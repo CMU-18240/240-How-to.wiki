@@ -12,8 +12,7 @@ course content won't be found here :-)
 It's both faster for you to get help, and easier for us TAs.
 
 If you have any questions, concerns, or notice any mistakes, feel free to
-contact Edric Kusuma at [ekusuma@cmu.edu](mailto:ekusuma@cmu.edu), or the course
-staff mailing list at
+contact the course staff mailing list at
 [ece240-staff@lists.andrew.cmu.edu](mailto:ece240-staff@lists.andrew.cmu.edu).
 
 ## ECE account creation
