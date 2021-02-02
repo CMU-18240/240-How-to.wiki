@@ -15,16 +15,9 @@ Below is a table with the list of TA office hours for the semester.
 | Sunday    | 1:30p - 2:30p   | Jonathan Ke  |
 |           | 2:30p - 3:30p   | Aleksander Tarczynski |
 
-## Lab office hours
-| Day       | Time            | TA             |
-|-----------|-----------------|----------------|
-| Monday    | 5:30p - 6:30p   | Jessica Meng   |
-| Wednesday | 5:30p - 6:30p   | Ali Hoffman    |
-| Thursday  | 5:30p - 6:30p   | Edric Kusuma   |
-
 ### Location
 Office Hours will all be done remotely, via Zoom. The link is posted on Canvas,
-but for your convenience [the link is also here](https://cmu.zoom.us/j/98310806510?pwd=YjZ4c3NjdmFlcFBCa093Y01OZ0FvZz09).
+but for your convenience [the link is also here](https://cmu.zoom.us/j/98348094374?pwd=VE11NVdhbzBVUW43K2dUcEpZTWVqdz09).
 
 If there isn't a TA during regularly scheduled Office Hours, please ping us on
 Piazza.
