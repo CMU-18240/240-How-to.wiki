@@ -53,11 +53,10 @@ project" checkmark is selected before clicking save.
 ## How to change editor preferences
 ![Quartus editor preferences](img/quartus_editorprefs.png)
 
-## About the FPGA
+## About the FPGA board
    * Switches and LEDs are *active high*. A switch that is up means logic 1 and
      an LED lights up when it receives a logic 1.
-   * Keys and LCD displays are *active low*. A key that is pressed means logic 0
-     and an LCD display lights up when it receives a logic 0.
+   * Keys are *active low*. A key that is pressed means logic 0.
    * When you program the FPGA using the instructions described, your design
      only stays in the FPGA while power is available. Turning off the FPGA means
      you have to reprogram it!
