@@ -3,16 +3,17 @@ Below is a table with the list of TA office hours for the semester.
 ## Regular office hours
 | Day       | Time            | TA             |
 |-----------|-----------------|----------------|
-| Monday    | 8:00a - 9:00a   | Jeffrey Luo    |
-|           | 10:00a - 11:00a | Ziyi Zuo       |
-|           | 1:30p - 2:30p   | Alan Song      |
-|           | 3:00p - 4:00p   | Ethan Wang     |
-| Wednesday | 1:00p - 2:00p   | Michael Chen   |
-|           | 3:30p - 4:30p   | Yuchi Zhang    |
-| Thursday  | 11:00a - 12:00a | Thomas DeLauro |
+| Monday    | 9:00a - 10:00a  | Claire Hu    |
+|           | 2:00p - 3:00p | Nadine Bao       |
+|           | 3:00p - 4:00p   | Ziyi Zuo     |
+| Tuesday   | 4:00p - 5:00p   | Christopher Hess |
+| Thursday  | 10:00a - 11:00a   | Thomas DeLauro   |
+|           | 4:00p - 5:00p   | Jeremy Dropkin    |
 | Friday    | 10:30a - 11:30a | Angel Peprah   |
-|           | 6:00p - 7:00p   | James Nguyen   |
-| Sunday    | 4:00p - 5:00p   | Deanyone Su    |
+|           | 5:00p - 6:00p   | Lisa Mishra   |
+| Saturday  | 12:00a - 1:00p   | Ali Hoffman    |
+| Sunday    | 1:30p - 2:30p   | Jonathan Ke  |
+|           | 2:30p - 3:30p   | Aleksander Tarczynski |
 
 ## Lab office hours
 | Day       | Time            | TA             |
