@@ -45,8 +45,8 @@ A splash screen should appear
    * Under the Device Family section, change the Family to Cyclone V
    * Under the "Show in 'Available devices'" list section, type **5CEBA4F23C7**
      into the Name filter. This device name is super important (i.e. your design
-     won't do anything if you get it wrong), so I suggest writing it down
-     somewhere.
+     won't do anything if you get it wrong).  Luckily, it is printed (in small
+     type) on the right side of the FPGA shield board (Stormchaser I/O Shield).
    * Click the **5CEBA4F23C7** device under the Available devices section to
      select it.
    * Click Next
