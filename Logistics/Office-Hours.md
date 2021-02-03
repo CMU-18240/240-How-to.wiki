@@ -22,5 +22,8 @@ but for your convenience [the link is also here](https://cmu.zoom.us/j/983480943
 If there isn't a TA during regularly scheduled Office Hours, please ping us on
 Piazza.
 
+### Lab office hours
+Starting at 5:30p on Tuesday, Wednesday, and Thursday, there will be lab office hours where students who have lab that day can come early and ask their lab TAs questions. 
+
 ## Prof Nace's Office Hours
 Prof Nace holds his office hours on Tuesdays from 3:45-5:45pm.  Just follow him from class to his OH Zoom room, which is different from the TA OH Zoom room.  The link is on Canvas, but [posted here as well](https://cmu.zoom.us/j/91967173831?pwd=ZVhWd3pnMjNpaFRsVWgxRW96UityZz09).
