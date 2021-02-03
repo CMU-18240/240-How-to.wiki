@@ -1,6 +1,7 @@
 ### [[Home]]
 ### Logistics
 * [[Office hours]]
+* [[TA Pictures]]
 * [[Regrade requests]]
 ### Setup
 * [[Getting an ECE account]]
