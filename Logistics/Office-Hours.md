@@ -6,7 +6,7 @@ Below is a table with the list of TA office hours for the semester.
 | Monday    | 9:00a - 10:00a  | Claire Hu    |
 |           | 2:00p - 3:00p | Nadine Bao       |
 |           | 3:00p - 4:00p   | Ziyi Zuo     |
-| Tuesday   | 4:00p - 5:00p   | Christopher Hess |
+| Tuesday   | 4:00p - 5:00p   | CJ Hess |
 | Thursday  | 10:00a - 11:00a   | Thomas DeLauro   |
 |           | 4:00p - 5:00p   | Jeremy Dropkin    |
 | Friday    | 10:30a - 11:30a | Angel Peprah   |
