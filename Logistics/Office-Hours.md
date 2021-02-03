@@ -11,7 +11,7 @@ Below is a table with the list of TA office hours for the semester.
 |           | 4:00p - 5:00p   | Jeremy Dropkin    |
 | Friday    | 10:30a - 11:30a | Angel Peprah   |
 |           | 5:00p - 6:00p   | Lisa Mishra   |
-| Saturday  | 12:00a - 1:00p   | Ali Hoffman    |
+| Saturday  | 11:00a - 12:00p   | Ali Hoffman    |
 | Sunday    | 1:30p - 2:30p   | Jonathan Ke  |
 |           | 2:30p - 3:30p   | Aleksander Tarczynski |
 
