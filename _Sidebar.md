@@ -34,7 +34,7 @@
 * [[Quartus VM Troubles]]
 ### handin240
 * [[FAQs]]
-* [[Overview]]
+* [[Overview of handin240]]
 
 ### [[Lab guidance]]
 
