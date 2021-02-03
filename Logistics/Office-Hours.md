@@ -21,3 +21,6 @@ but for your convenience [the link is also here](https://cmu.zoom.us/j/983480943
 
 If there isn't a TA during regularly scheduled Office Hours, please ping us on
 Piazza.
+
+## Prof Nace's Office Hours
+Prof Nace holds his office hours on Tuesdays from 3:45-5:45pm.  Just follow him from class to his OH Zoom room, which is different from the TA OH Zoom room.  The link is on Canvas, but [posted here as well](https://cmu.zoom.us/j/91967173831?pwd=ZVhWd3pnMjNpaFRsVWgxRW96UityZz09).
