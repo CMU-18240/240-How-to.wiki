@@ -1,4 +1,6 @@
-# Installing and Using the "Live Share" Visual Studio Code Extension
+If you want to learn to set up and use Visual Studio code consult [[Using Visual Studio Code]]
+
+# The "Live Share" Visual Studio Code Extension
 
 Live Share is a 1st party Microsoft extension for Visual Studio Code, which allows files and directories to be worked on by multiple people at once. Think like sharing documents on Google Drive, where you can see the cursor of other people, with edits updated in real time. Furthermore, this extension allows terminals to be shared across users, leave comments throughout files, and more.
 
