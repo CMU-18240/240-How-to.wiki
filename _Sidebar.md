@@ -12,7 +12,7 @@
 ### Text Editor Stuff
 * [[Using Sublime Text 3]]
 * [[Using Visual Studio Code]]
-* [[Visual Studio Code Live Share Extension]]
+* [[File Collaboration Using VSCode]]
 ### Terminal Stuff
 * [[Using SSH]]
 * [[Copying files with SCP]]
