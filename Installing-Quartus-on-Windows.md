@@ -1,8 +1,7 @@
 # Installing quartus
 1. Download [Quartus Prime Lite Edition](https://fpgasoftware.intel.com/20.1/?edition=lite&platform=windows). You will need to create an Intel Account. Clicking the download button will lead you to create an account.
 
-> Select "Quartus Prime (includes Nios II EDS)" and "Cyclone V device support":
-> Make sure to select "Lite" or "Standard Edition
+> Select "Quartus Prime (includes Nios II EDS)" and "Cyclone V device support" (Make sure to select "Lite" or "Standard Edition):
 >
 > (NOTE: This website is kinda wonky, you may need to disable adblock to download)
 
