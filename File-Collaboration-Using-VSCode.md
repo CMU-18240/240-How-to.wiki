@@ -18,7 +18,7 @@ Live Share is a 1st party Microsoft extension for Visual Studio Code, which allo
 
 ![](https://i.imgur.com/1ZYqWrK.png)
 
-## Starting a Live Share session
+## Creating a Live Share session
 
 1. To start a session, click on "Live Share" at the bottom of the VSCode Window. If you haven't logged into VSCode yet, it'll probably ask you to do so now. A session can also be started from the Live Share tab on the far left (the one that looks like an arrow going over a dot), by clicking the blue "Share" button. 
 2. A notification will pop up saying a URL has been copied to your clipboard. That link will allow VSCode users to join your session. 
@@ -35,3 +35,8 @@ Joining a session requires a join link, information on creating one can be found
 
 ![How to manually join a session](https://i.imgur.com/czkWnSy.png)
  
+## Stuff You Should Know
+
+* Edits to files made in a live share session will only be saved for the user who created the session. 
+
+* Using a shared terminal means the group is using the terminal of the user who created the session. All aliases, PATHs, extensions, and software from other users will NOT be used.
