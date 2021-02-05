@@ -25,3 +25,5 @@ _Note: If you are on any other platform, it would typically be better to just ru
 > Also, you may need to VPN onto the campus to use the Quartus licence on the VM
 
 If you have any questions about the VM or run into any issues, please post on Piazza, email the staff list, or come to OH! :)
+
+_Note: If you have any issues on Mac, see the troubleshooting guide [here](https://github.com/CMU-18240/240-How-to/wiki/Quartus-VM-Troubles)_
