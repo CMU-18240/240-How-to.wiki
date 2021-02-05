@@ -13,7 +13,7 @@ Live Share is a 1st party Microsoft extension for Visual Studio Code, which allo
 1. Open VSCode, and navigate to the extensions tab.
 2. Type in "live share" and the correct extension should be first on the list. Verify that the author is "Microsoft".
 3. Click "Install" 
-4. (This step requires being ssh'ed into the ECE servers) Since most work for 240 is done on the ECE servers, we need to make sure the extension is installed when SSH'ed into said servers. Make sure there's nothing in the search bar on the extensions tab, and you should see the list of extensions installed locally. Scroll down to live share and click the blue box with "Install in SSH: ece".  
+4. (This step requires being ssh'ed into the ECE servers) Since most work for 240 is done on the ECE servers, we need to make sure the extension can be used when SSH'ed into said servers. Make sure there's nothing in the search bar on the extensions tab, and you should see the list of extensions installed locally. Scroll down to live share and click the blue box with "Install in SSH: ece".  
 5. Live Share should show up under the "SSH: ECE - INSTALLED" List
 
 ![](https://i.imgur.com/1ZYqWrK.png)
