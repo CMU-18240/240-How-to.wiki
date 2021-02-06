@@ -8,7 +8,7 @@ _Note: If you are on any other platform, it would typically be better to just ru
 1. Download the image
 
 > You can either grab it at `/afs/ece/class/ece240/handout/vm/VM-image.tar.gz` or on Canvas
-
+``
 > The image is called `VM-image.tar.gz` and the associated documentation is called `VM-guide.pdf`
 
 2. Install VMWare. 
@@ -23,6 +23,10 @@ _Note: If you are on any other platform, it would typically be better to just ru
 >> In your Mac settings, go to "System Preferences" > "Security and Privacy” > “Allow VMWare go access computer”
 >> You may need to restart/remove the cable after enabling this if the VM still doesn't detect
 > Also, you may need to VPN onto the campus to use the Quartus licence on the VM
+
+4. Install Git (optional)
+> Open a terminal in the VM and run the following commands:
+`sudo apt-get update` and then `sudo apt-get install git`
 
 If you have any questions about the VM or run into any issues, please post on Piazza, email the staff list, or come to OH! :)
 
