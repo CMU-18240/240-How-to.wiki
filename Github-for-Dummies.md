@@ -1,0 +1,32 @@
+First you’ll need a github account. Register for one here: https://github.com/
+
+You can use the website by itself to create and maintain repositories but using git in conjunction can make it really easy to maintain codebases for programming assignments. 
+You can use git to create the repository but for now, use the github website to create a new repository. You can do so by navigating to the top right corner of the site and clicking on the plus, and then on _new repository_. It is recommended to make the repository private.
+
+![](https://i.imgur.com/moBk1Uc.png)
+
+![](https://i.imgur.com/FjfZ9XU.png)
+
+***
+
+* To begin maintaining the repository within the AFS system, you want to clone it using git. To do so, in your terminal client type: `git clone [repository-link]`
+  * This copies the repository as a directory in your current directory.
+  * To retrieve your repository link, navigate to your repository within github and copy the _https link_. It should be in the form of _[link].git _
+  * After adding some files, you can find the https link by pressing the green clone or download button. You want to copy the .git link.
+  * You can then navigate to your repository directory and start adding and editing files.
+
+![](https://i.imgur.com/jHuMHOC.png)<br/>
+**NOTE: This is after you've added files to your repository. If it's freshly made, it may look like this:** <br/>
+![](https://i.imgur.com/8mqzXnL.png)
+***
+
+* To add/update files to your github repository type: `git add [file-name]`
+* To remove files from your github repository type: `git rm [file-name]`
+  * Use the `-r` flag if you’re attempting to remove a directory and its contents.
+* After adding files, you need to commit them. Type: `git commit -m “[comments]”`
+  * This is where you provide details on the files you added or edited.
+* To finalize your file adds, type: `git push`
+  * Provide your github username and password when prompted. 
+  * If done correctly, the changes should show in your repository on the github website. 
+
+If want to know more git commands and learn more about the git system, refer to: http://rogerdudler.github.io/git-guide/
