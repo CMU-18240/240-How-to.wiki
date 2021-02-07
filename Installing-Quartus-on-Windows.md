@@ -32,7 +32,7 @@
 >
 > (NOTE: Certain drivers may fail to install, but we are just looking for the Altera USB-Blaster Device Driver Package)
 >
-> If you are having driver troubles, try [this] link. NOTE: Make sure to restart after so that you re-enable device signature enforcement!
+> If you are having driver troubles, try [this](https://www.quora.com/If-Windows-found-driver-software-for-your-device-but-encountered-an-error-while-attempting-to-install-it-how-do-you-fix-it) link. NOTE: Make sure to restart after so that you re-enable device signature enforcement!
 
 ![](https://i.imgur.com/k19euPM.jpg)
 
