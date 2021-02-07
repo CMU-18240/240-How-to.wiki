@@ -29,4 +29,10 @@ You can use git to create the repository but for now, use the github website to 
   * Provide your github username and password when prompted. 
   * If done correctly, the changes should show in your repository on the github website. 
 
+
+***
+* To share your github repository to other people, navigate to settings -> manage access -> invite collaborator.
+![](https://i.imgur.com/01TdMTP.png)
+***
+
 If want to know more git commands and learn more about the git system, refer to: http://rogerdudler.github.io/git-guide/
