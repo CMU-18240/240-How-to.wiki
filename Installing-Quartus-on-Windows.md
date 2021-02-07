@@ -31,6 +31,8 @@
 > On success, you should see this: 
 >
 > (NOTE: Certain drivers may fail to install, but we are just looking for the Altera USB-Blaster Device Driver Package)
+>
+> If you are having driver troubles, try [this] link. NOTE: Make sure to restart after so that you re-enable device signature enforcement!
 
 ![](https://i.imgur.com/k19euPM.jpg)
 
