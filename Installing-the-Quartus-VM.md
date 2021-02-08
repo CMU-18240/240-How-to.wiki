@@ -10,6 +10,8 @@ _Note: If you are on any other platform, it would typically be better to just ru
 > You can either grab it at `/afs/ece/class/ece240/handout/vm/VM-image.tar.gz` or on Canvas under Modules > Labs
 
 > The image is called `VM-image.tar.gz` and the associated documentation is called `VM-guide.pdf`
+>
+> You will need to unpack this tar to get the image
 
 2. Install VMWare. 
 
