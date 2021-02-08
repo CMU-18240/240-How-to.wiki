@@ -5,7 +5,6 @@ Below is a table with the list of TA office hours for the semester.
 |-----------|-----------------|----------------|
 | Monday    | 9:00a - 10:00a  | Claire Hu    |
 |           | 2:00p - 3:00p | Nadine Bao       |
-|           | 3:00p - 4:00p   | Ziyi Zuo     |
 | Wednesday | 3:00p - 4:00p   | CJ Hess |
 | Thursday  | 10:00a - 11:00a   | Thomas DeLauro   |
 |           | 4:00p - 5:00p   | Jeremy Dropkin    |
@@ -14,6 +13,7 @@ Below is a table with the list of TA office hours for the semester.
 | Saturday  | 11:00a - 12:00p   | Ali Hoffmann    |
 | Sunday    | 1:30p - 2:30p   | Jonathan Ke  |
 |           | 2:30p - 3:30p   | Aleksander Tarczynski |
+|           | 9:00p - 10:00p  | Ziyi Zuo |
 
 ### Location
 Office Hours will all be done remotely, via Zoom. The link is posted on Canvas,
