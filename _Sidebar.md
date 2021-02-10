@@ -14,6 +14,7 @@
 * [[Using Sublime Text 3]]
 * [[Using Visual Studio Code]]
 * [[File Collaboration Using VSCode]]
+* [[File Collaboration using Lazy Students (EDAPlayground)]]
 ### Terminal Stuff
 * [[Using SSH]]
 * [[Copying files with SCP]]
