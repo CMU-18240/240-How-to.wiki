@@ -1,7 +1,7 @@
 First you’ll need a github account. Register for one here: https://github.com/
 
 You can use the website by itself to create and maintain repositories but using git in conjunction can make it really easy to maintain codebases for programming assignments. 
-You can use git to create the repository but for now, use the github website to create a new repository. You can do so by navigating to the top right corner of the site and clicking on the plus, and then on _new repository_. It is recommended to make the repository private.
+You can use git to create the repository but for now, use the github website to create a new repository. You can do so by navigating to the top right corner of the site and clicking on the plus, and then on _new repository_. If the repository will contain answers to homework or lab in the class, you must make the repository private.  Otherwise, if someone finds your public repository and copies from it, you will have aided in an Academic Integrity Violation and will not enjoy the outcome.
 
 ![](https://i.imgur.com/moBk1Uc.png)
 
