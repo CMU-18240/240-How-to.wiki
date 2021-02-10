@@ -33,6 +33,8 @@
 > (NOTE: Certain drivers may fail to install, but we are just looking for the Altera USB-Blaster Device Driver Package)
 >
 > If you are having driver troubles, try [this](https://www.quora.com/If-Windows-found-driver-software-for-your-device-but-encountered-an-error-while-attempting-to-install-it-how-do-you-fix-it) link. NOTE: Make sure to restart after so that you re-enable device signature enforcement!
+>
+> If this is giving you even more troubles, you may have to [disable SecureBoot] (https://fossbytes.com/enable-disable-secure-boot-windows-8-10/)
 
 ![](https://i.imgur.com/k19euPM.jpg)
 
