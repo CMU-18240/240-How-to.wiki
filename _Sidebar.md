@@ -28,6 +28,7 @@
 * [[Compiling and Simulating with VCS]]
 * [[Simulating a single module]]
 * [[Waveform viewer]]
+* [[What is this error about BAD Quad?]]
 ### Quartus
 * [[Creating a new project]]
 * [[Useful things to know]]
