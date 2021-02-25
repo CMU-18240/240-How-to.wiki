@@ -55,7 +55,7 @@ Instructions for installing it are here: https://www.cmu.edu/computing/services/
 ![](https://imgur.com/bPKHrbV.jpg)
 
 5. Save the configuration
-6. To connect, open the command pallet (Ctrl + Shift + p) and select "SSH FS: Connect as Workspace Folder"
+6. To connect, open the command pallet (Ctrl + Shift + p) and select "SSH FS: Add as Workspace Folder"
 7. When prompted, enter your password. Your workspace folder should be loaded on the left:
 ![](https://imgur.com/RvJgtU5.jpg)
 8. Congratulations! You have connected to the ECE machine. Saving in VS Code should automatically sync the file to the server
