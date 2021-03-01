@@ -32,6 +32,7 @@
 ### Quartus
 * [[Creating a new project]]
 * [[Useful things to know]]
+* [[Stormchaser Board]]
 * [[Installing Quartus on Windows]]
 ### Quartus on Mac
 * [[Installing the Quartus VM]]
