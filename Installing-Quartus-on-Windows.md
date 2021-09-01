@@ -36,6 +36,10 @@
 >
 > If this is giving you even more troubles, you may have to [disable SecureBoot](https://fossbytes.com/enable-disable-secure-boot-windows-8-10/)
 >
+> If this is giving you even even more troubles, you'll need to [disable Driver Signature Enforcement](https://windowsreport.com/driver-signature-enforcement-windows-10/). 
+>
+> FOR SECURITY PURPOSES, please restart you computer and revert the SecureBoot and driver changes after you've finished installing the drivers.
+>
 > **NOTE: YOUR DRIVER ISSUES ARE LIKELY DUE TO THE FACT THAT ALTERA _DOESN'T SIGN THEIR DRIVERS_**
 
 ![](https://i.imgur.com/k19euPM.jpg)
