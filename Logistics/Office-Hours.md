@@ -7,7 +7,7 @@ Below is a table with the list of TA office hours for the semester.
 |           | 10:30a - 11:30a | Larry Geng       |
 |           | 10:30a - 11:30a | Paa Nii Tetteh       |
 | Wednesday | 4:00p - 5:00p   | Jon Recta |
-| Thursday  | 1:00a - 11:00p   | Ali Hoffmann   |
+| Friday  | 2:30 - 3:30p   | Ali Hoffmann   |
 | Sunday    | 3:00p - 4:00p   | CJ Hess  |
 |           | 4:00p - 5:00p   | Aleksander Tarczynski |
 |           | 7:30p - 8:30p  | Jonathan Ke |
