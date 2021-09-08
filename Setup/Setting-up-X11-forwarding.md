@@ -32,9 +32,9 @@ it set up, you're ~~probably~~ definitely a more advanced user than I am.
 
 # Windows
 There are many X11 servers for Windows out there due to a lack of official
-support, so if you can find one that works for you then go for it. I use
+support, so if you can find one that works for you then go for it. ~~I use
 [VcXsrv](https://sourceforge.net/projects/vcxsrv/), so this guide will focus on
-that.
+that.~~ Vcxsrv has not worked recently, please use MobaXTerm.
 
 Just open the link to their download page and install. Once that is installed,
 you'll want to edit your `/etc/environment` by typing
