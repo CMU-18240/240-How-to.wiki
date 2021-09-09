@@ -16,9 +16,9 @@ fi
 ```
 source /afs/ece.cmu.edu/class/ece240/bin/setup_240
 ```
-Note: As of F20, to ensure you don't have any permission errors when logging into Non-ECE machines, you will want to add a check to see if you are on the ECE machines:
+Note: As of F20, to ensure you don't have any permission errors when logging into Non-ECE machines, you will want to add a check to see if you are on the ECE machines (or in HH A104):
 ```
-if [[ "$HOSTNAME" = *"ece"* ]]; then
+if [[ "$HOSTNAME" = *"ece"* || "$HOSTNAME" = *"hh"* ]]; then
   source /afs/ece.cmu.edu/class/ece240/bin/setup_240
   # Feel free to add any other ECE-specific setup commands here
 fi
