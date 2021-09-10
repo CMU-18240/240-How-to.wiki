@@ -10,6 +10,7 @@
 * [[Creating SSH shortcuts]]
 * [[Setting up 18240 paths]]
 * [[Github for Dummies]]
+* [[Unix Start Up Guide]]
 ### Text Editor Stuff
 * [[Using Sublime Text 3]]
 * [[Using Visual Studio Code]]
