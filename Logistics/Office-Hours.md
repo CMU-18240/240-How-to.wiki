@@ -5,18 +5,18 @@ Below is a table with the list of TA office hours for the semester.
 |-----------|-----------------|----------------|
 | Monday    | 9:00a - 10:00a  | Claire Hu    |
 |           | 10:30a - 11:30a | Larry Geng       |
-|           | 10:30a - 11:30a | Paa Nii Tetteh       |
 |           | 12:15 - 1:15p  | Jonathan Ke |
 | Wednesday | 4:00p - 5:00p   | Jon Recta |
 | Friday  | 2:30 - 3:30p   | Ali Hoffmann   |
 | Sunday    | 3:00p - 4:00p   | CJ Hess  |
+|           | 3:00p - 4:00p | Paa Nii Tetteh       |
 |           | 4:00p - 5:00p   | Aleksander Tarczynski |
 
 ### Location
 TA Office Hours will be held in the 1300 wing of HH.  Find them in one of the coves.
 
 ### Lab office hours
-Starting at 5:30p on Tuesday, Wednesday, and Thursday, there will be lab office hours where students who have lab that day can come early and ask their lab TAs questions. 
+Starting at 6:00p on Tuesday, Wednesday, and Thursday, there will be lab office hours where students who have lab that day can come early and ask their lab TAs questions. 
 
 ## Prof Nace's Office Hours
 Prof Nace holds his office hours on Tuesdays from 3:00-5:00pm.  Just follow him from class to his office.  Or, show up at his office (HH A206).
