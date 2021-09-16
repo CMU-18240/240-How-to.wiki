@@ -43,11 +43,10 @@ A splash screen should appear
    * Click Add
 4. On Family & Device Settings [page 3 of 5], do the following:
    * Under the Device Family section, change the Family to Cyclone V
-   * Under the "Show in 'Available devices'" list section, type **5CEBA4F23C7**
+   * Under the "Show in 'Available devices'" list section, type **EP4CE115F29C7**
      into the Name filter. This device name is super important (i.e. your design
-     won't do anything if you get it wrong).  Luckily, it is printed (in small
-     type) on the right side of the FPGA shield board (Stormchaser I/O Shield).
-   * Click the **5CEBA4F23C7** device under the Available devices section to
+     won't do anything if you get it wrong).
+   * Click the **EP4115F29C7** device under the Available devices section to
      select it.
    * Click Next
 5. On EDA Tool Settings [page 4 of 5] and Summary [page 5 of 5], do the
