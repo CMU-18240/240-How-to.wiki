@@ -16,7 +16,7 @@ come in handy to anyone else that uses VS Code.
     "protocol": "sftp",
     "port": 22,
     "username": "ANDREWID",
-    "remotePath": "/afs/ece.cmu.edu/usr/ANDREWID/Private/YOUR_240_FOLDER",
+    "remotePath": "/afs/ece.cmu.edu/usr/ANDREWID/private/YOUR_240_FOLDER",
     "uploadOnSave": true
 }
 ```
