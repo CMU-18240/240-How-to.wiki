@@ -42,7 +42,7 @@ A splash screen should appear
    * Click Open
    * Click Add
 4. On Family & Device Settings [page 3 of 5], do the following:
-   * Under the Device Family section, change the Family to Cyclone V
+   * Under the Device Family section, change the Family to Cyclone IV
    * Under the "Show in 'Available devices'" list section, type **EP4CE115F29C7**
      into the Name filter. This device name is super important (i.e. your design
      won't do anything if you get it wrong).
