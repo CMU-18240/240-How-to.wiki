@@ -4,15 +4,16 @@ A big thank you to the student that posted these instructions! I'm sure it will
 come in handy to anyone else that uses VS Code.
 
 ## Using SFTP in VS Code
-1. Create a folder in your local machine that you want to synchronize a
+1. Download the SFTP extension. Go to [here](https://marketplace.visualstudio.com/items?itemName=liximomo.sftp) to do that.
+2. Create a folder in your local machine that you want to synchronize a
    directory on the ECE machines with.
-2. Open that folder in VS Code, and hit F1.
-3. Type `sftp` and choose "SFTP: Config".
-4. Save your `sftp.json` file as:
+3. Open that folder in VS Code, and hit F1.
+4. Type `sftp` and choose "SFTP: Config".
+5. Save your `sftp.json` file as:
 ```json
 {
     "name": "SOME NAME",
-    "host": "ece001.campus.ece.cmu.local", // choose between 001 and 031
+    "host": "unix.andrew.cmu.edu",
     "protocol": "sftp",
     "port": 22,
     "username": "ANDREWID",
@@ -23,11 +24,9 @@ come in handy to anyone else that uses VS Code.
 Make sure you fill the `name`, `host`, `username`, and `remotePath` fields with
 the correct values for your uses.
 
-Note that because this SFTPs into the on-campus ECE machines, you will need to use a VPN when trying to work off-campus.
-
-You can download it here: https://www.cmu.edu/computing/software/all/cisco-anyconnect/
-
-Instructions for installing it are here: https://www.cmu.edu/computing/services/endpoint/network-access/vpn/how-to/
+6. Restart VSCode and navigate to the directory where the .vscode/sftp.json file you wrote above is contained.
+7. If you right click your file explorer in VSCode, look for `sync local to remote`, `sync remote to local`, or `sync both directions`. Clicking on these will either copy any new files in your local directory to the target AFS space, copy any files in the AFS space to your local directory, or copy in both directions. 
+8. If you edit a file in your SFTP connected directory, the changes will automatically be written to the remote directory. Try it! In your local directory, using VSCode, create a test.txt file and write `hello world`. Now ssh into your ECE directory and go to the remote path you specified above. You should see a new file called test.txt! 
 
 ## Using SSHFS on VS Code
 1. Install plug-in: https://marketplace.visualstudio.com/items?itemName=Kelvin.vscode-sshfs
