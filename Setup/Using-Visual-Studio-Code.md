@@ -24,7 +24,7 @@ come in handy to anyone else that uses VS Code.
 Make sure you fill the `name`, `host`, `username`, and `remotePath` fields with
 the correct values for your uses.
 
-6. Restart VSCode and navigate to the directory where the .vscode/sftp.json file you wrote above is contained.
+6. Restart VSCode and navigate to the directory where the .vscode/sftp.json file you wrote above is contained within.
 7. If you right click your file explorer in VSCode, look for `sync local to remote`, `sync remote to local`, or `sync both directions`. Clicking on these will either copy any new files in your local directory to the target AFS space, copy any files in the AFS space to your local directory, or copy in both directions. 
 8. If you edit a file in your SFTP connected directory, the changes will automatically be written to the remote directory. Try it! In your local directory, using VSCode, create a test.txt file and write `hello world`. Now ssh into your ECE directory and go to the remote path you specified above. You should see a new file called test.txt! 
 
