@@ -25,7 +25,7 @@ ls ~/.ssh
 ```
 
 ## Modifying your SSH config
-We will be adding the following block of text to our `~/.ssh/config`
+We will be adding the following block of text to our `~/.ssh/config`.  DO NOT SIMPLY COPY AND PASTE THIS BLOCK.  See the notes below, as you have to customize it with favorite machine and your own Andrew ID.
 ```
 Host cmu
 Hostname unix.andrew.cmu.edu
