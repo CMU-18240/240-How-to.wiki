@@ -20,11 +20,6 @@ Some of these commands have more functionality, but the more niche usages will b
      * The source file should also include the path to that file.
      * The destination is the path location that you wish to copy the file to. The destination can also be a file path to a destination file.
      * Use the -r flag to copy directories.
-* scp [source] [dest]
-     * Copies a file or directory from the source to the destination across computer hosts (for example from your local PC to an ECE server.
-     * The source can be either a local directory (in the machine you are currently in) or if you want to access a remote host it must be formatted [user@]SRC_HOST:]pathToFile1.
-     * The destination is the path location that you wish to copy the file to. The destination can also be a file path to a destination file. If you want to access a remote host it must be formatted [user@]DEST_HOST:]pathToFile2.
-     * Use the -r flag to copy directories.
 * mv [source] [dest]
      * Moves a file or directory from the source to the destination.
      * The source file should also include the path to that file.
@@ -38,6 +33,7 @@ Some of these commands have more functionality, but the more niche usages will b
      * Makes a new directory in the current directory.
 * touch [file-name]
      * Creates an empty file
+* [scp](https://github.com/CMU-18240/240-How-to/wiki/Copying-files-with-SCP)
 
 
 # Vim/Emacs
