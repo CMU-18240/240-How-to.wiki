@@ -3,14 +3,14 @@ Below is a table with the list of TA office hours for the semester.
 ## Regular office hours
 | Day       | Time            | TA             |
 |-----------|-----------------|----------------|
-| Monday    | 10:30a - 11:30a | Larry Geng       |
-|           | 12:15 - 1:15p  | Jonathan Ke |
-| Wednesday | 4:00p - 5:00p   | Jon Recta |
-| Friday  | 2:30 - 3:30p   | Ali Hoffmann   |
-|           | 3:30 - 4:30p | Claire Hu |
-| Sunday    | 3:00p - 4:00p   | CJ Hess  |
-|           | 3:00p - 4:00p | Paa Nii Tetteh       |
-|           | 4:00p - 5:00p   | Aleksander Tarczynski |
+| Monday    | 12:15 - 1:15p   | Ali Hoffmann       |
+|           | 12:15 - 1:15p   | Angel Peprah |
+| Wednesday | 11:00 - noon    | Aleksander Tarczynski |
+| Thursday  | 4:30 - 5:30p    | Claire Hu   |
+| Friday    | 10:00 - 11:00a  | Jonathan Ke |
+|           | 5:00p - 6:00p   | Thomas Kang  |
+|  Sunday   | 2:00p - 3:00p   | Paa Nii Tetteh       |
+|           | 4:00p - 5:00p   | Jon Recta |
 
 ### Location
 TA Office Hours will be held in the 1300 wing of HH.  Find them in one of the coves.
