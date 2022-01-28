@@ -3,7 +3,7 @@ If you want to work on code on the ECE servers from off campus, see [Working Off
 A big thank you to the student that posted these instructions! I'm sure it will
 come in handy to anyone else that uses VS Code.
 
-## A Set of Nice VSCode Shortcuts for Perusing...
+## A Set of Nice VSCode Shortcuts for You Enjoyment...
 https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
 
 ## Using SFTP in VS Code
