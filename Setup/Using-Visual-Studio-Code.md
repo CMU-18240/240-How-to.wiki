@@ -4,7 +4,7 @@ A big thank you to the student that posted these instructions! I'm sure it will
 come in handy to anyone else that uses VS Code.
 
 ## Using SFTP in VS Code
-1. Download the SFTP extension. Go to [here](https://marketplace.visualstudio.com/items?itemName=liximomo.sftp) to do that.
+1. Download the SFTP extension. Go to [here](https://marketplace.visualstudio.com/items?itemName=Natizyskunk.sftp) to do that.
 2. Create a folder in your local machine that you want to synchronize a
    directory on the ECE machines with.
 3. Open that folder in VS Code, and hit F1.
@@ -27,7 +27,7 @@ the correct values for your uses.
 YOUR_240_FOLDER can be found by typing the command `pwd` while in the folder that you would like to use for 240.
 
 6. Restart VSCode and navigate to the directory where the .vscode/sftp.json file you wrote above is contained within.
-7. If you right click your file explorer in VSCode, look for `sync local to remote`, `sync remote to local`, or `sync both directions`. Clicking on these will either copy any new files in your local directory to the target AFS space, copy any files in the AFS space to your local directory, or copy in both directions. 
+7. If you type Cmd + Shift + P on Mac or Control + Shift + P on Windows, a command palette should pop up. Type SFTP into the palette and you should see the options SFTP: Sync Local -> Remote and SFTP: Sync Remote -> Local. Choose the first to copy your local files to your remote directory. Choose the second if you want to sync your remote files to your local directory. 
 8. If you edit a file in your SFTP connected directory, the changes will automatically be written to the remote directory. Try it! In your local directory, using VSCode, create a test.txt file and write `hello world`. Now ssh into your ECE directory and go to the remote path you specified above. You should see a new file called test.txt! 
 
 ## Using SSHFS on VS Code
