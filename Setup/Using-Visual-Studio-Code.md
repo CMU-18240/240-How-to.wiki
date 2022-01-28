@@ -3,6 +3,9 @@ If you want to work on code on the ECE servers from off campus, see [Working Off
 A big thank you to the student that posted these instructions! I'm sure it will
 come in handy to anyone else that uses VS Code.
 
+## A Set of Nice VSCode Shortcuts for Perusing...
+https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
+
 ## Using SFTP in VS Code
 1. Download the SFTP extension. Go to [here](https://marketplace.visualstudio.com/items?itemName=Natizyskunk.sftp) to do that.
 2. Create a folder in your local machine that you want to synchronize a
