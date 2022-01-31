@@ -5,8 +5,8 @@ Below is a table with the list of TA office hours for the semester.
 |-----------|-----------------|----------------|
 | Monday    | 12:15 - 1:15p   | Ali Hoffmann       |
 |           | 12:15 - 1:15p   | Angel Peprah |
-| Wednesday | 11:00 - noon    | Aleksander Tarczynski |
-| Thursday  | 4:30 - 5:30p    | Claire Hu   |
+| Thursday  | 11:00 - noon    | Aleksander Tarczynski |
+|           | 4:30 - 5:30p    | Claire Hu   |
 | Friday    | 10:00 - 11:00a  | Jonathan Ke |
 |           | 5:00p - 6:00p   | Thomas Kang  |
 |  Sunday   | 2:00p - 3:00p   | Paa Nii Tetteh       |
