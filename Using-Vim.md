@@ -1,0 +1,1 @@
+Due to the old Vim version on the ECE machines (7.4), Vim does not have syntax highligting for SystemVerilog.
