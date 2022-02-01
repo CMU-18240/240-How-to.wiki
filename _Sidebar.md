@@ -16,6 +16,7 @@
 * [[Using Visual Studio Code]]
 * [[File Collaboration Using VSCode]]
 * [[File Collaboration For Lazy Students (EDAPlayground)]]
+* [[Using Vim]]
 ### Terminal Stuff
 * [[Using SSH]]
 * [[Copying files with SCP]]
