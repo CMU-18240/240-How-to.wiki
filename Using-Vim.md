@@ -14,3 +14,5 @@ Due to the old Vim version on the ECE machines (7.4), Vim does not have syntax h
 `cp /afs/ece.cmu.edu/class/ece240/lib/sverilog-vim/systemverilog.vim ~/.vim/syntax/`
 
 `cp /afs/ece.cmu.edu/class/ece240/lib/sverilog-vim/verilog-detect.vim ~/.vim/ftdetect/`
+
+Credit to Michael Crotty for making these files!
