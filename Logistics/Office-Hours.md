@@ -8,6 +8,7 @@ Below is a table with the list of TA office hours for the semester.
 | Thursday  | 11:00 - noon    | Aleksander Tarczynski |
 |           | 4:30 - 5:30p    | Claire Hu   |
 | Friday    | 10:00 - 11:00a  | Jonathan Ke |
+|           | 3:00 - 4:00p    | Aichen Yao |
 |           | 5:00p - 6:00p   | Thomas Kang  |
 |  Sunday   | 2:00p - 3:00p   | Paa Nii Tetteh       |
 |           | 4:00p - 5:00p   | Jon Recta |
