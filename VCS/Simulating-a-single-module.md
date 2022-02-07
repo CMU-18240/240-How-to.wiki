@@ -7,6 +7,8 @@ multiple testbenches/top-level modules. Running this simulation would cause
 nonsensical results. By following the steps here you no longer have to comment
 out all but one of your top-level modules (yay!).
 
+# Documented Method
+
 Run `vlogan` to "analyze" your file. This is a parsing step that is normally
 executed by VCS, so you don't need to run `vlogan` if you’re going to run `vcs`
 anyways.
@@ -22,6 +24,16 @@ Run vcs, specifying the module name instead of a file name.
 vcs -sverilog -nc <module_name>
 ```
 Execute compiled simulation
+```bash
+./simv
+```
+# Undocumented Method
+
+Run vcs, specifying all files first, then the desired top module after `-top`:
+```bash
+vcs -sverilog -nc filename.sv -top module_name
+```
+As above, run your simulation (or add the `-R` flag to the line above):
 ```bash
 ./simv
 ```
