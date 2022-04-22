@@ -17,6 +17,7 @@
 * [[File Collaboration Using VSCode]]
 * [[File Collaboration For Lazy Students (EDAPlayground)]]
 * [[Using Vim]]
+* [[VSCode highlighting for RISC240]]
 ### Terminal Stuff
 * [[Using SSH]]
 * [[Copying files with SCP]]
