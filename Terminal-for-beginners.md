@@ -33,7 +33,7 @@ Keep in mind that this is a very brief overview, most of the commands have a lot
      * Makes a new directory in the current directory.
 * touch [file-name]
      * Creates an empty file
-* [scp](https://github.com/CMU-18240/240-How-to/wiki/Copying-files-with-SCP)
+* [scp]([Copying files over SSH])
 
 
 # Vim/Emacs
