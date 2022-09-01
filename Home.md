@@ -12,7 +12,7 @@ course content won't be found here :-)
 It's both faster for you to get help, and easier for us TAs.
 
 If you have any questions, concerns, or notice any mistakes, feel free to
-contact the course staff mailing list at `ece240-staff (at) lists.andrew.cmu.edu`
+contact the course staff mailing list at `ece240-staff (a_t) lists.andrew.cmu.edu`
 
 ## Setting up your environment
 Below is the order of pages I recommend you visit for setting up. If you know
