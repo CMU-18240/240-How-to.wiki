@@ -1,11 +1,11 @@
-If 18-240 is your first course that uses Unix (or if you're a bit rusty) then you might need to brush up on your Unix skills!
+If 18-240 is your first course that uses a terminal/command line interface (CLI) (or if you're a bit rusty) then you might need to brush up!
 
 # Terminal
 
 This guide assumes you have already set up a terminal environment. If you have not, then run through these instructions before reading this guide:
 https://github.com/CMU-18240/240-How-to/wiki/Getting-a-terminal
 
-Some of these commands have more functionality, but the more niche usages will be handwaved.
+Keep in mind that this is a very brief overview, most of the commands have a lot more functionality than what is briefly explained here.
 
 * ls 
      * Shows a list of all files and directories in the current directory.
