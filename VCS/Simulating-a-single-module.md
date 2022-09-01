@@ -7,7 +7,7 @@ multiple testbenches/top-level modules. Running this simulation would cause
 nonsensical results. By following the steps here you no longer have to comment
 out all but one of your top-level modules.
 
-# Documented Method
+# Method 1
 
 Run `vlogan` to "analyze" your file. This is a parsing step that is normally
 executed by VCS, so you don't need to run `vlogan` if you’re going to run `vcs`
@@ -27,7 +27,7 @@ Execute compiled simulation
 ```bash
 ./simv
 ```
-# Undocumented Method
+# Method 2
 
 Run vcs, specifying all files first, then the desired top module after `-top`:
 ```bash
