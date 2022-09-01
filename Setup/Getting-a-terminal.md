@@ -20,7 +20,7 @@ configure it more to your liking there are other third-party terminals out there
 you may use. Personally I'm a fan of [iTerm2](https://www.iterm2.com/), but as
 with everything YMMV.
 
-# Linux
+# GNU/Linux
 Like Mac OS, you already have a perfectly functional Unix terminal. Simply
 search for `terminal` in your application menu and the first result should be
 the right one.
