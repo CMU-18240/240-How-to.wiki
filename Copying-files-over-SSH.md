@@ -5,7 +5,7 @@ The general workflow for coding assignments in 240 is:
 
 That last step may be complicated if you're not working at a lab computer. The
 PDF is located on an ECE machine, but you need to upload from your local
-machine...the way we do that is using `scp`.
+machine...the way we do that is using `scp` or `sshfs`.
 
 ## What is `scp`?
 `scp`, or `secure copy` is a tool that allows us to copy files remotely. It is
