@@ -1,7 +1,5 @@
 The work you do in this class (and many of the ECE/CS classes at CMU) will involve a (bash) terminal one way or another. If you don't have a working terminal environment, this page will serve to help you with that.
 
-If you already have a terminal you like/have been using, go ahead and skip this page.
-
 Before we begin, go to the setup for your operating system:
 - [Mac OS](#mac-os)
 - [GNU/Linux](#gnulinux)
