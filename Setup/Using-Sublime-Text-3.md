@@ -1,12 +1,8 @@
 If you want to work on code on the ECE servers from off campus, see [Working Off Campus](Working-Off-Campus)
 
-Wow you're using Sublime! That's a great choice. Much easier to use than vim (looks at Edric). I'm used to Sublime Text 3, so this guide will reference that version in particular, but I believe Sublime Text 2 is similar enough that the same process should work fine.
-
 You can download Sublime Text 3 from here: https://www.sublimetext.com/3
 
-Note that this is a trial. It never expires, but this is a paid software product. You could theoretically use it indefinitely without paying, but it is ethical to pay for the products and services you use. I plan to, eventually, pay for the product seeing as I've used it for several years now.
-
-Rants aside, you now need Package Control. Follow the directions here: https://packagecontrol.io/installation
+You now need Package Control. Follow the directions here: https://packagecontrol.io/installation
 
 Then you want SFTP: https://wbond.net/sublime_packages/sftp/installation
 
