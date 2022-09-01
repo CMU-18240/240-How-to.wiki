@@ -16,7 +16,7 @@ https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
 ```json
 {
     "name": "SOME NAME",
-    "host": "unix.andrew.cmu.edu",
+    "host": "HOST",
     "protocol": "sftp",
     "port": 22,
     "username": "ANDREWID",
