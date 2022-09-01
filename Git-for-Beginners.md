@@ -1,5 +1,5 @@
 ## Learning Git
-Git is an incredibly powerful way to collaborate with others, and do version control on your code. We highly recommend learning more about it. Somme guides can be found [here](https://www.digitalocean.com/community/cheatsheets/how-to-use-git-a-reference-guide), [here](https://www.digitalocean.com/community/tutorials/how-to-use-git-effectively), and [here](http://rogerdudler.github.io/git-guide/)
+Git is an incredibly powerful way to collaborate with others, and do version control on your code. We highly recommend learning more about it. Some guides can be found [here](https://www.digitalocean.com/community/cheatsheets/how-to-use-git-a-reference-guide), [here](https://www.digitalocean.com/community/tutorials/how-to-use-git-effectively), and [here](http://rogerdudler.github.io/git-guide/)
 
 ## Repository hosting
 While a git repository can be hosted anywhere (e.g. same file system, remote client) The most common places that folks use to store git repositories are [Gitlab](https://www.gitlab.com), [Sourcehut](https://sr.ht/), and [Github](https://www.github.com).
