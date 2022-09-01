@@ -15,7 +15,7 @@ _Note: If you are on any other platform, it would typically be better to just ru
 
 2. Install VMWare. 
 
-> CMU offers a license [here](https://www.cmu.edu/computing/software/all/vmware/index.html?fbclid=IwAR2OWiUpB9Azd-ZJ_jtW3HNC6_0k60n_jBhCw0Efz0uCxW8TJvj3eQ2zyfA)
+> CMU offers a license [here](https://www.cmu.edu/computing/software/all/vmware/index.html)
 > You might need to update the software, so check for updates after installing. 
 
 3. Run VMWare
