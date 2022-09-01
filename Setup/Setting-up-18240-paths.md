@@ -16,6 +16,9 @@ fi
 ```
 source /afs/ece.cmu.edu/class/ece240/bin/setup_240
 ```
+
+Beware that this setup script may conflict with other classes! If you have issues, ensure that no other class setup scripts are in your `.bashrc`
+
 Note: As of F20, to ensure you don't have any permission errors when logging into Non-ECE machines, you will want to add a check to see if you are on the ECE machines:
 ```
 if [[ -r /afs/ece.cmu.edu/class/ece240 ]]; then
