@@ -8,7 +8,7 @@ Then you want SFTP: https://wbond.net/sublime_packages/sftp/installation
 
 You should set up the ECE server as a profile. Go to `File > SFTP > Setup Server`. Save it with an appropriate name (I use "cmuece") and then fill out the fields in the text file.
 
-I'll put my own here as an example. At the very least you should change the "user" field to your own andrewid and change the "remote_path" field to your own home directory.
+I'll put my own here as an example. Note that you need to change the `host`, `remote_path` and `user` for this to work.
 
 ```
 {
@@ -17,11 +17,11 @@ I'll put my own here as an example. At the very least you should change the "use
 
     // sftp, ftp or ftps
     "type": "sftp",
-    "host": "ece015.campus.ece.cmu.local",
-    "user": "deanyons",
+    "host": "eceXXX.campus.ece.cmu.local",
+    "user": "acarnegie",
     "port": "22",
 
-    "remote_path": "/afs/ece/usr/deanyons/Private/",
+    "remote_path": "/afs/ece/usr/acarnegie/Private/",
     "connect_timeout": 10,
     "keepalive": 120,
 
