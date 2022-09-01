@@ -14,15 +14,6 @@ It's both faster for you to get help, and easier for us TAs.
 If you have any questions, concerns, or notice any mistakes, feel free to
 contact the course staff mailing list at `ece240-staff (at) lists.andrew.cmu.edu`
 
-## ECE account creation
-~~In order to do the work in this class, you are *required* to have an ECE
-account, separate from your normal Andrew account.~~
-
-~~Follow the guidance on [this page](Getting-an-ECE-account) to do this.~~
-
-**As of August 29, 2020, this step is no longer required.** You should be 
-able to remotely access the ECE clusters using your general CMU credentials.
-
 ## Setting up your environment
 Below is the order of pages I recommend you visit for setting up. If you know
 what you're doing and have done earlier pages, feel free to skip steps.
