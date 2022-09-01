@@ -4,7 +4,6 @@
 * [[TA Pictures]]
 * [[Regrade requests]]
 ### Setup
-* [[Getting an ECE account]]
 * [[Getting a terminal]]
 * [[Setting up X11 forwarding]]
 * [[Creating SSH shortcuts]]
