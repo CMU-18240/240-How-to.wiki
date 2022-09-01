@@ -23,8 +23,7 @@ ssh ece.campus
 To skip having to type your password twice.
 
 ### The manual way
-If you are on campus wifi, or on the campus VPN then you should be able to SSH
-with
+You should be able to SSH into the ECE machines with
 ```bash
 ssh -Y <andrewid>@ece0XX.ece.local.cmu.edu
 ```
