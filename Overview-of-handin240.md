@@ -11,35 +11,7 @@ you still have problems/questions, then please post on Piazza.
 ## Usage
 **IMPORTANT!!!**
 
-Before you can use this script, *you must perform some setup*. Thankfully this
-setup only needs to be done once.
-
-### Initialization
-First of all, you'll have to make some edits to your `.bashrc` and
-`.bash_profile` (hopefully you'll have already done this beforehand, preferrably
-in preparation for Lab0).
-
-1. **If you are not doing this on a computer in the ECE lab:** SSH into an ECE machine. There is a guide on this Wiki if you're confused as to what SSH means.
-2. Add the following line to your `~/.bashrc`
-
-```
-source /afs/ece/class/ece240/bin/setup_240
-```
-3. Add the following lines to your `~/.bash_profile`
-
-```
-if [ -f $HOME/.bashrc ]; then
-    source $HOME/.bashrc
-fi
-```
-
-If you did this correctly, then the next time you log on (you'll have to close and reopen your terminal) you should be able to type the following commands without receiving an error:
-```bash
-$ which vcs
-$ which quartus
-$ which vlogan
-$ which handin240
-```
+Before you can use this script, [you must perform some setup](wiki#setting-up-your-environment)
 
 Now that you've done this, simply run
 ```bash
