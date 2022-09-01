@@ -19,7 +19,7 @@
 * [[VSCode highlighting for RISC240]]
 ### Terminal Stuff
 * [[Using SSH]]
-* [[Copying files with SCP or SSHFS]]
+* [[Copying files over SSH]]
 * [[Configuring folder permissions with FS]]
 * [[Expanding tabs to spaces in Vim]]
 * [[Resolving locale errors]]
