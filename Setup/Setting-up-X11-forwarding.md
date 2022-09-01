@@ -16,6 +16,8 @@ Choose your operating system:
 - [GNU/Linux and other Unix like systems](#gnulinux-and-other-unix-like-systems)
 - [Windows](#windows)
 
+Also look at [speeding up your X11](#speeding-up-x11)
+
 # Mac OS
 Getting X11 setup is fairly straightforward--chances are you already have it
 installed. You may already have XQuartz in `Applications/Utilities/XQuartz`. If
