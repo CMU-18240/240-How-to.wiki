@@ -11,10 +11,6 @@
 Read the homework handout for the deadline. Attempts to run `handin240` for
 overdue assignments will *not* work, as we do not accept late work.
 
-**If the homework is due at 5:00 PM and you're trying to submit at 4:59 PM...**
-
-![You're gonna have a bad time](img/bad_time.jpg)
-
 Please *please* **please** leave ample time before the deadline to submit. We
 are not responsible for your inability to plan accordingly.
 
