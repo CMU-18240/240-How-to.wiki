@@ -9,29 +9,27 @@ If you have any problems/questions *please read this in its entirety first*. If
 you still have problems/questions, then please post on Piazza.
 
 ## Usage
-**IMPORTANT!!!**
-
 Before you can use this script, [you must perform some setup](home#setting-up-your-environment)
 
-Now that you've done this, simply run
+After setup, simply run
 ```bash
-$ init_handin240
+init_handin240
 ```
 and you'll have installed all the necessary dependencies for the handin script.
 
 ### Using the handin script
 To actually perform a handin, first make sure you are in a folder that has **all** of the files you need to hand in for the homework. Then run
 ```bash
-$ handin240 hwNum
+handin240 hwNum
 ```
 Where `hwNum` is the number of the homework you are trying to submit. For example, to submit hw1 you would type into your terminal
 ```bash
-$ handin240 hw1
+handin240 hw1
 ```
 
 You may find it helpful to see what else the script can do:
 ```bash
-$ handin240 -h
+handin240 -h
 ```
 
 The handin script will do the following:
@@ -56,7 +54,7 @@ Of course, sometimes you simply don't have time to finish all of an assignment.
 We get it, it happens all too often. If you want to handin an incomplete
 assignment then run the script with the `-f` flag:
 ```bash
-$ handin240 hwNum -f
+handin240 hwNum -f
 ```
 and this will force the handin with incomplete files.
 
