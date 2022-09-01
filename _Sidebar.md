@@ -9,7 +9,7 @@
 * [[Creating SSH shortcuts]]
 * [[Setting up 18240 paths]]
 * [[Git for Beginners]]
-* [[Unix Start Up Guide]]
+* [[Terminal for Beginners]]
 ### Text Editor Stuff
 * [[Using Sublime Text 3]]
 * [[Using Visual Studio Code]]
