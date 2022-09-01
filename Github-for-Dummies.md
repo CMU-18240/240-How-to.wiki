@@ -1,4 +1,4 @@
-Note: CMU hosts an ECE Gitlab account that you should have an account to: https://git.ece.cmu.edu/ . You will not be required to create an account for this.
+Note: CMU hosts an ECE Gitlab account that you should have an account to: https://git.ece.cmu.edu/ . You will not be required to create an account for this, but you need to be on campus or on the Campus VPN to access it.
 
 First you’ll need a github account. Register for one here: https://github.com/
 
