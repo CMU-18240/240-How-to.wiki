@@ -19,16 +19,13 @@ First of all, you'll have to make some edits to your `.bashrc` and
 `.bash_profile` (hopefully you'll have already done this beforehand, preferrably
 in preparation for Lab0).
 
-1. **If you are not doing this on a computer in the ECE lab:** SSH into an ECE
-   machine. There is a Unix guide on Canvas if you're confused as to what SSH
-   means.
+1. **If you are not doing this on a computer in the ECE lab:** SSH into an ECE machine. There is a guide on this Wiki if you're confused as to what SSH means.
 2. Edit your `.bashrc` by typing (do not type in the `$`!)
 
 ```bash
 $ vim ~/.bashrc
 ```
-If you are not familiar with Vim, then guide on Canvas also goes through this.
-Otherwise you can just Google how to use Vim.
+If you are not familiar with Vim, then guide on Canvas also goes through this. Otherwise you can just Google how to use Vim.
 3. Add the following line to your `.bashrc`
 
 ```
@@ -47,9 +44,7 @@ if [ -f $HOME/.bashrc ]; then
 fi
 ```
 
-If you did this correctly, then the next time you log on (you'll have to close
-and reopen your terminal) you should be able to type the following commands
-without receiving an error:
+If you did this correctly, then the next time you log on (you'll have to close and reopen your terminal) you should be able to type the following commands without receiving an error:
 ```bash
 $ which vcs
 $ which quartus
@@ -64,13 +59,11 @@ $ init_handin240
 and you'll have installed all the necessary dependencies for the handin script.
 
 ### Using the handin script
-To actually perform a handin, first make sure you are in a folder that has
-**all** of the files you need to hand in for the homework. Then run
+To actually perform a handin, first make sure you are in a folder that has **all** of the files you need to hand in for the homework. Then run
 ```bash
 $ handin240 hwNum
 ```
-Where `hwNum` is the number of the homework you are trying to submit. For
-example, to submit hw1 you would type into your terminal
+Where `hwNum` is the number of the homework you are trying to submit. For example, to submit hw1 you would type into your terminal
 ```bash
 $ handin240 hw1
 ```
