@@ -69,10 +69,7 @@ and synthesize your code in 240!
 ```bash
 ssh ece
 ```
-Will actually SSH into the ECE machines. Note that these machines are *usually*
-not available off-campus, but by doing something called "SSH tunneling" we can
-bypass this. Unfortunately as a consequence you will have to type in a password
-*twice*.
+Will actually SSH into the ECE machines. Note that these machines are only available on the CMU domain, so if you are off campus, you must [VPN in](Working-Off-Campus).
 
 ```bash
 ssh ece.campus
