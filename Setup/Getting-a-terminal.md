@@ -4,7 +4,7 @@ If you already have a terminal you like/have been using, go ahead and skip this 
 
 Before we begin, go to the setup for your operating system:
 - [Mac OS](#mac-os)
-- [Linux](#linux)
+- [GNU/Linux](#GNU/Linux)
 - [Windows](#windows)
 
 # Mac OS
