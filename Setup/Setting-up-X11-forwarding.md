@@ -13,7 +13,7 @@ largely make this step unecessary.
 
 Choose your operating system:
 - [Mac OS](#mac-os)
-- [Linux](#gnulinux)
+- [GNU/Linux and other Unix like systems](#gnulinux-and-other-unix-like-systems)
 - [Windows](#windows)
 
 # Mac OS
@@ -22,7 +22,7 @@ installed. You may already have XQuartz in `Applications/Utilities/XQuartz`. If
 not, then you can [download it here](https://www.xquartz.org/) and install. Make
 sure you restart your computer after installing.
 
-# GNU/Linux
+# GNU/Linux and other Unix like systems
 Most GNU/Linux Desktop Environments use X11/Wayland/Mir as a backend. Wayland/Mir have 
 an X11 server for X11 forwarding. X11 servers require no additonal configuration.
 If you are using a DE without an X11/Wayland environment, you likely are not 
