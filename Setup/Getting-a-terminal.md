@@ -10,7 +10,7 @@ Before we begin, go to the setup for your operating system:
 # Mac OS
 As Mac OS is already a POSIX compliant system, you should already have a terminal emulator ready to go at `Applications/Utilities/Terminal` (or type `terminal` into Spotlight to save some time).
 
-The builtin terminal is perfectly sufficient for your needs, but if you want to configure it more to your liking there are other third-party terminals out there you may use. Personally I'm a fan of [iTerm2](https://www.iterm2.com/), but as with everything YMMV.
+The builtin terminal emulator is perfectly sufficient for your needs, but if you want to configure it more to your liking there are other third-party terminal emulator out there you may use. One option is [iTerm2](https://www.iterm2.com/), but as with everything YMMV.
 
 # GNU/Linux
 Assuming you are using a Desktop environment, you already have a perfectly functional terminal emulator. Simply search for `terminal` in your application menu and the first result should be the right one.
