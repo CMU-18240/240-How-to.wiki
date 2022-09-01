@@ -1,12 +1,4 @@
-You may have noticed that in our style guidelines, we expressly forbid the use
-of tabs in our code. There are a number of reasons why this is the case, but
-[here's one reason](https://stackoverflow.blog/2017/06/15/developers-use-spaces-make-money-use-tabs/).
-Perhaps more pertinent for you, using spaces over tabs means *you won't lose
-style points for that*.
-
-Unfortunately, by default Vim puts in a tab whenever you press Tab on your
-keyboard, which as you may imagine gets annoying. Fortunately we can configure
-Vim to not be stupid.
+You may have noticed that in our style guidelines, we expressly forbid the use of tabs in our code. Unfortunately, by default Vim puts in a tab whenever you press Tab on your keyboard, which as you may imagine gets annoying. Fortunately we can configure Vim to use spaces instead of tabs.
 
 ## Editing your `vimrc`
 To do this, simply open your `.vimrc` file:
