@@ -25,8 +25,8 @@ installed. You may already have XQuartz in `Applications/Utilities/XQuartz`. If
 not, then you can [download it here](https://www.xquartz.org/) and install. Make
 sure you restart your computer after installing.
 
-# Linux
-Most Linux Desktop Environments use X11/Wayland as a backend. Wayland has 
+# GNU/Linux
+Most GNU/Linux Desktop Environments use X11/Wayland as a backend. Wayland has 
 an X11 backend for X11 forwarding. X11 servers require no additonal configuration.
 
 # Windows
