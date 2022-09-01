@@ -64,7 +64,7 @@ Reference: https://stackoverflow.com/questions/61110603/how-to-set-up-working-x1
 1. Make sure BOTH private and public are enabled (you might have to unlock the setting by clicking "Change settings")
 
 ### Fix forwarding on WSL2
-1. Open ~/.bashrc (on your WSL environment) and add the following lines to the bottom:
+1. Open `~/.bashrc` (on your WSL environment) and add the following lines to the bottom:
 ```
 export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0
 export LIBGL_ALWAYS_INDIRECT=1
