@@ -8,7 +8,7 @@
 * [[Setting up X11 forwarding]]
 * [[Creating SSH shortcuts]]
 * [[Setting up 18240 paths]]
-* [[Github for Dummies]]
+* [[Git for Beginners]]
 * [[Unix Start Up Guide]]
 ### Text Editor Stuff
 * [[Using Sublime Text 3]]
