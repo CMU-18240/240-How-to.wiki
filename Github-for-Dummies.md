@@ -1,5 +1,7 @@
 Note: CMU hosts an ECE Gitlab account that you should have an account to: https://git.ece.cmu.edu/ . You will not be required to create an account for this, but you need to be on campus or on the Campus VPN to access it.
 
+If want to know more git commands and learn more about the git system, refer to: http://rogerdudler.github.io/git-guide/
+
 First you’ll need a github account. Register for one here: https://github.com/
 
 You can use the website by itself to create and maintain repositories but using git in conjunction can make it really easy to maintain codebases for programming assignments. 
@@ -36,5 +38,3 @@ You can use git to create the repository but for now, use the github website to 
 * To share your github repository to other people, navigate to settings -> manage access -> invite collaborator.
 ![](https://i.imgur.com/01TdMTP.png)
 ***
-
-If want to know more git commands and learn more about the git system, refer to: http://rogerdudler.github.io/git-guide/
