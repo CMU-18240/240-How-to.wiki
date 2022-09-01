@@ -22,7 +22,7 @@ In the past, getting a bash environment on Windows can be...troublesome. Thankfu
 
 The [official guide linked here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) is fairly comprehensive, and should get you up and running to run Ubuntu on your machine.
 
-But if you're too lazy to click a link, here's an (abridged) guide:
+Here's an (abridged) guide:
 1. Hit the "Windows" key and type `powershell`.
 2. Click on the option to open "Windows PowerShell" *as an adminstrator*.
 3. Type ```Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux``` into Powershell.
