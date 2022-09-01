@@ -20,7 +20,7 @@
 ### Terminal Stuff
 * [[Using SSH]]
 * [[Copying files over SSH]]
-* [[Configuring folder permissions with FS]]
+* [[Configuring AFS folder permissions with FS]]
 * [[Expanding tabs to spaces in Vim]]
 * [[Resolving locale errors]]
 ### SystemVerilog (SV) Stuff
