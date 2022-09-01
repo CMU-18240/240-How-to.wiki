@@ -14,7 +14,7 @@
 * [[Using Sublime Text 3]]
 * [[Using Visual Studio Code]]
 * [[File Collaboration Using VSCode]]
-* [[File Collaboration For Lazy Students (EDAPlayground)]]
+* [[File Collaboration with EDAPlayground]]
 * [[Using Vim]]
 * [[VSCode highlighting for RISC240]]
 ### Terminal Stuff
