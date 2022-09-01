@@ -1,6 +1,6 @@
 VCS  is  a  very  popular  and  powerful  simulation  program  for  a  variety of  simulation  languages,  including SystemVerilog. We shall use it as our primary simulation platform in 18-240 because it handles SystemVerilog quite well.  Should you continue on the digital design course track, you will undoubtedly use it again in at least 18-341, 18-447, and 18-725.  In addition to using VCS in lab / cluster (HH 1305), you can access VCS remotely on any of the ECE servers.
 
-Unfortunately, VCS is proprietary (i.e. expensive) software that has been licensed to the ECE department.  You can't get a copy for your laptop (unless if you are willing to shell out lots of $$$$).  I also haven't found a suitable open-sourced simulator that allows for all of the features we use in 18-240 and 18-341.  Thus, we are stuck with running VCS on ECE servers.
+Unfortunately, VCS is proprietary (i.e. expensive) software that has been licensed to the ECE department. I haven't found a suitable open-sourced simulator that allows for all of the features we use in 18-240 and 18-341.  Thus, we are stuck with running VCS on ECE servers.
 
 VCS works by compiling your SystemVerilog file into an executable, which you then run. You start by using a text editor to write your hardware description into a file (or files) with the extension `.sv`.  You can execute the file by running the simulation.  You can re-run the simulation by re-executing the file. But, if you make changes to your hardware description, **you must compile before running again.**
 
