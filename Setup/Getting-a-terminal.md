@@ -21,9 +21,11 @@ you may use. Personally I'm a fan of [iTerm2](https://www.iterm2.com/), but as
 with everything YMMV.
 
 # GNU/Linux
-Like Mac OS, you already have a perfectly functional Unix terminal. Simply
-search for `terminal` in your application menu and the first result should be
-the right one.
+Assuming you are using a Desktop environment, you already have a perfectly 
+functional terminal emulator. Simply search for `terminal` in your application 
+menu and the first result should be the right one.
+
+If not, you are using the terminal already and don't need this guide.
 
 # Windows
 In the past, getting a Unix environment on Windows can be...troublesome.
