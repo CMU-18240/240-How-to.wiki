@@ -26,9 +26,9 @@ not, then you can [download it here](https://www.xquartz.org/) and install. Make
 sure you restart your computer after installing.
 
 # Linux
-If memory serves, X11 should already be set up on most Linux distributions.
-Correct me if I'm wrong, but chances are if you're on a distro that doesn't have
-it set up, you're ~~probably~~ definitely a more advanced user than I am.
+X11/Wayland should already be set up on most Linux distributions (unless you
+are using a DE that I am unaware of....). Wayland has an X11 backend for X11 
+forwarding.
 
 # Windows
 There are many X11 servers for Windows out there due to a lack of official
