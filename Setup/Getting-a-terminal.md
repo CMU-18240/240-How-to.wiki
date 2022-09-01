@@ -2,7 +2,7 @@ The work you do in this class (and many of the ECE/CS classes at CMU) will invol
 
 Before we begin, go to the setup for your operating system:
 - [Mac OS](#mac-os)
-- [GNU/Linux](#gnulinux-and-other-unix-like-systems)
+- [GNU/Linux and other Unix-like systems](#gnulinux-and-other-unix-like-systems)
 - [Windows](#windows)
 
 # Mac OS
@@ -10,7 +10,7 @@ As Mac OS is already a POSIX compliant system, you should already have a termina
 
 The builtin terminal emulator is perfectly sufficient for your needs, but if you want to configure it more to your liking there are other third-party terminal emulator out there you may use. One option is [iTerm2](https://www.iterm2.com/), but as with everything YMMV.
 
-# GNU/Linux and other Unix-Like systems
+# GNU/Linux and other Unix-like systems
 Assuming you are using a Desktop environment, you already have a perfectly functional terminal emulator. Simply search for `terminal` in your application menu and the first result should be the right one.
 
 If not, you are using the terminal already and don't need this guide.
