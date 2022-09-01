@@ -34,5 +34,5 @@ Where `<andrewid>` is your Andrew ID, and `XX` in `ece0XX` is any number between
 If you are off campus, then things are a little more complicated. [This
 page](Working-Off-Campus) should have the instructions you need.
 
-**TL;DR: Having to type that long address is kinda annoying. Do the fast method
+**TL;DR: Having to type that long address is tedious. Do the fast method
 if possible.**
