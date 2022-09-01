@@ -41,8 +41,7 @@ Vim and Emacs are the two main text editors installed on the Andrew File System 
 * https://github.com/CMU-18240/240-How-to/wiki/Using-Sublime-Text-3
 
 ## Which to use?
-* Default Vim is faster, but is less intuitive to use since by default does not allow mouse usage.
-* Default Emacs is slower to load, but more intuitive to use since it allows mouse usage and has GUI buttons for save, copy and paste.
+We would encourage you to try both and see which you prefer. Most of this is a user preference.
 
 ## Vim:
 * To use vim to edit a file, run vim [file-name]
