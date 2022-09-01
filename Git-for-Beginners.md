@@ -1,11 +1,11 @@
 ## Learning Git
 Git is an incredibly powerful way to collaborate with others, and do version control on your code. We highly recommend learning more about it. Somme guides can be found [here](https://www.digitalocean.com/community/cheatsheets/how-to-use-git-a-reference-guide), [here](https://www.digitalocean.com/community/tutorials/how-to-use-git-effectively), and [here](http://rogerdudler.github.io/git-guide/)
 
-## CMU ECE Gitlab
-CMU hosts an [ECE Gitlab instance](https://git.ece.cmu.edu/). You will not be required to create an account for this (as your ECE Account is your login), but you need to be on campus or on the Campus VPN to access it.
-
 ## Repository hosting
 While a git repository can be hosted anywhere (e.g. same file system, remote client) The most common places that folks use to store git repositories are [Gitlab](https://www.gitlab.com), [Sourcehut](https://sr.ht/), and [Github](https://www.github.com).
+
+## CMU ECE Gitlab
+CMU hosts an [ECE Gitlab instance](https://git.ece.cmu.edu/). You will not be required to create an account for this (as your ECE Account is your login), but you need to be on campus or on the Campus VPN to access it.
 
 ## Important note about repositories
 If the repository will contain answers to homework or lab in the class, you must make the repository private. Otherwise, if someone finds your public repository and copies from it, you will have aided in an Academic Integrity Violation and will not enjoy the outcome.
