@@ -51,3 +51,8 @@ So the remote path now becomes
 ece:path/to/file
 ```
 which is pretty neat.
+
+## sshfs
+
+On GNU/Linux systems (and maybe OS X?), you can mount a remote filesystem you can ssh into with
+`sshfs`. See [this guide](https://www.redhat.com/sysadmin/sshfs) for instructions.
