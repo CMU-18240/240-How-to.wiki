@@ -11,7 +11,7 @@ you still have problems/questions, then please post on Piazza.
 ## Usage
 **IMPORTANT!!!**
 
-Before you can use this script, [you must perform some setup](wiki#setting-up-your-environment)
+Before you can use this script, [you must perform some setup](home#setting-up-your-environment)
 
 Now that you've done this, simply run
 ```bash
