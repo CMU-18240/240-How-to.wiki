@@ -4,7 +4,7 @@ If want to know more git commands and learn more about the git system, refer to:
 ## CMU ECE Gitlab
 CMU hosts an ECE Gitlab instance that you should have an account to: https://git.ece.cmu.edu/ . You will not be required to create an account for this, but you need to be on campus or on the Campus VPN to access it.
 
-## Gitlab/Github
+## Repository hosting
 While a git repository can be hosted anywhere (e.g. same file system, remote client) The most common places that folks use to store git repositories are (Gitlab)[https://www.gitlab.com], (Sourcehut)[https://sr.ht/],  and [Github](https://www.github.com).
 
 ## Important note about repositories
