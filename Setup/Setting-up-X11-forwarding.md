@@ -70,9 +70,9 @@ export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/nu
 export LIBGL_ALWAYS_INDIRECT=1
 ```
 1. Save and exit
-1. In your terminal, reload the bashrc with the command (without $): 
+1. In your terminal, reload the bashrc with the command: 
 ```bash
-$ source ~/.bashrc
+source ~/.bashrc
 ```
 
 ### Start X11 server with specific settings
