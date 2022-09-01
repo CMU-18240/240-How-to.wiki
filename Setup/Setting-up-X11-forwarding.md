@@ -37,11 +37,7 @@ support, so if you can find one that works for you then go for it. ~~I use
 that.~~ Vcxsrv has not worked recently, please use MobaXTerm.
 
 Just open the link to their download page and install. Once that is installed,
-you'll want to edit your `/etc/environment` by typing
-```bash
-sudo vim /etc/environment
-```
-and add the following line to it:
+you'll want to edit your `/etc/environment` by adding the following line to it:
 ```
 DISPLAY="localhost:0"
 ```
