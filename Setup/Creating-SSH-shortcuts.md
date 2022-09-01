@@ -74,9 +74,6 @@ Will actually SSH into the ECE machines. Note that these machines are only avail
 ```bash
 ssh ece.campus
 ```
-This one is special because it does not use SSH tunneling. It skips a step in
-that you don't have to type in two passwords, but **using this requires you to
-be either on-campus on connected to the CMU VPN**.
 
 ## Resolving permission errors on .ssh/config
 You may run into a problem where trying to SSH gives an error like
