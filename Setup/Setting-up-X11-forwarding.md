@@ -13,7 +13,7 @@ largely make this step unecessary.
 
 Choose your operating system:
 - [Mac OS](#mac-os)
-- [Linux](#linux)
+- [Linux](#gnulinux)
 - [Windows](#windows)
 
 # Mac OS
@@ -23,7 +23,7 @@ not, then you can [download it here](https://www.xquartz.org/) and install. Make
 sure you restart your computer after installing.
 
 # GNU/Linux
-Most GNU/Linux Desktop Environments use X11/Wayland as a backend. Wayland has 
+Most GNU/Linux Desktop Environments use X11/Wayland/Mir as a backend. Wayland/Mir have 
 an X11 backend for X11 forwarding. X11 servers require no additonal configuration.
 If you are using a DE without an X11/Wayland environment, you likely are not 
 reading this section, as you know what you are doing.
