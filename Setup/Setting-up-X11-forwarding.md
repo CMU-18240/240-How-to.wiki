@@ -82,5 +82,36 @@ $ source ~/.bashrc
 1. On the third page of the configuration, make sure to tick "Disable access control"
 1. Finish setup and start the x server
 
+# Speeding up X11
+You may notice that opening those X11 windows on your laptop can be quite...*slow*. As you can imagine when working with GUIs like Quartus and the waveform viewer this can get frustrating. Try dragging signals around the waveform viewer and you'll see what I'm talking about. Thankfully this can be improved. Not fixed completely, but improved.
+
+If you followed the steps in the [SSH shortcut setup](Creating-SSH-shortcuts) page then we'll just be adding a few lines to your `.ssh/config` file.
+
+First open it up
+```bash
+vim ~/.ssh/config
+```
+
+and in the block where you defined
+```
+Host cmu ece ece.campus
+ForwardX11 yes
+ForwardX11Trusted yes
+User $ANDREWID
+```
+
+you'll want to add lines so that it looks like this:
+```
+Host cmu ece ece.campus
+ForwardX11 yes
+ForwardX11Trusted yes
+User $ANDREWID
+Cipher chacha20-poly1305@openssh.com
+Compression yes
+```
+
+Save and quit. I find that these significantly speed up the X11 stuff for me,
+but like a lot of things computers, your mileage may vary.
+
 # Next step
 Now we can [set up our SSH shortcuts](Creating-SSH-shortcuts).
