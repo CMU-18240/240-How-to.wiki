@@ -31,8 +31,4 @@ ssh -Y <andrewid>@ece0XX.ece.local.cmu.edu
 Where `<andrewid>` is your Andrew ID, and `XX` in `ece0XX` is any number between
 `00` and `31`, inclusive.
 
-If you are off campus, then things are a little more complicated. [This
-page](Working-Off-Campus) should have the instructions you need.
-
-**TL;DR: Having to type that long address is tedious. Do the fast method
-if possible.**
+If you are off campus, you must use a VPN to access the numbered ECE servers [This page](Working-Off-Campus) should have the instructions you need.
