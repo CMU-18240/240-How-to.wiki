@@ -10,7 +10,7 @@ CMU hosts an [ECE Gitlab instance](https://git.ece.cmu.edu/). You will not be re
 ## Important note about repositories
 If the repository will contain answers to homework or lab in the class, you must make the repository private. Otherwise, if someone finds your public repository and copies from it, you will have aided in an Academic Integrity Violation and will not enjoy the outcome.
 
-The ECE CMU Gitlab makes repositories private by default, no others do.
+The CMU ECE Gitlab makes repositories private by default, no others do.
 
 ## Github
 First you’ll need a github account. Register for one here: https://github.com/
