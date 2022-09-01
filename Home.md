@@ -19,8 +19,6 @@ Below is the order of pages I recommend you visit for setting up. If you know
 what you're doing and have done earlier pages, feel free to skip steps.
 
 **Everyone will have to do [Step 4](Setting-up-18240-paths) regardless.**
-The instructions there are specific to the course so 99.99% of you would not
-have done those steps yet.
 
 1. [Getting a terminal](Getting-a-terminal)
 2. [Setting up X11 forwarding](Setting-up-X11-forwarding)
