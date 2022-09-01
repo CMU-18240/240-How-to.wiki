@@ -44,7 +44,7 @@ clear after doing this, *then* go ahead and ask away.
 #### It says my handin directory wasn't found.
 It's likely that one of two things is happening:
 1. We haven't opened the handin yet on the servers. There may be a delay in
-   setting up the assignment, [or maybe we forgot to open it](img/oops.png).
+   setting up the assignment, or maybe we forgot to open it.
    **Post a Piazza question so we can get on that**.
 2. Your name isn't in the class roster. This could be because you're on the
    waitlist, or there's some other administrative mistake. **Post a private
