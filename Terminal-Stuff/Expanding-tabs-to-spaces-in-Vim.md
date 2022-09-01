@@ -13,6 +13,4 @@ set shiftwidth=4
 set expandtab
 ```
 
-Note that the above will replace your tabs with **4** spaces. If you wish, you
-can change that number to the number of spaces you want. Just be reasonable,
-please.
+Note that the above will replace your tabs with **4** spaces. If you wish, you can change that number to the number of spaces you want.
