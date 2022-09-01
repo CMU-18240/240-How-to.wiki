@@ -6,7 +6,7 @@ that.
 Inside of `~/.ssh/config` (if you already have the file), we can define SSH
 "shortcuts" so instead of typing, say:
 ```bash
-ssh -Y acarnegie@some.long.host.name.you.hate.typing.andrew.cmu.edu
+ssh -Y acarnegie@foo.andrew.cmu.edu
 ```
 you can simply do
 ```bash
