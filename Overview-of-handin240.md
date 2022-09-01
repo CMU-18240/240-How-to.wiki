@@ -6,8 +6,7 @@ easier.
 Written in Python, updated to Python3
 
 If you have any problems/questions *please read this in its entirety first*. If
-you still have problems/questions, then put up a post on Piazza or contact Edric
-at <ekusuma@cmu.edu>.
+you still have problems/questions, then please post on Piazza.
 
 ## Usage
 **IMPORTANT!!!**
