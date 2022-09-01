@@ -54,5 +54,5 @@ which is pretty neat.
 
 ## sshfs
 
-On GNU/Linux systems (and maybe OS X?), you can mount a remote filesystem you can ssh into with
+On GNU/Linux and other Unix-like systems (and maybe OS X?), you can mount a remote filesystem you can ssh into with
 `sshfs`. See [this guide](https://www.redhat.com/sysadmin/sshfs) for instructions.
