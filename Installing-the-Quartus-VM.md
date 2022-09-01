@@ -1,4 +1,4 @@
-# On Mac
+# On Mac (x86 Machines)
 If you are on a Mac, you will not be able to run Quartus natively. Instead, you'll need to run a VM image that we will provide. The image runs Debian 9 and already has Quartus installed and ready to run.
 
 **THE SUDO PASSWORD FOR THE IMAGE IS `341`**
