@@ -26,9 +26,8 @@ not, then you can [download it here](https://www.xquartz.org/) and install. Make
 sure you restart your computer after installing.
 
 # Linux
-X11/Wayland should already be set up on most Linux distributions (unless you
-are using a DE that I am unaware of....). Wayland has an X11 backend for X11 
-forwarding.
+Most Linux Desktop Environments use X Server/Wayland as a backend. Wayland has 
+an X11 backend for X11 forwarding.
 
 # Windows
 There are many X11 servers for Windows out there due to a lack of official
