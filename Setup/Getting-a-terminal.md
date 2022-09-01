@@ -1,5 +1,5 @@
 The work you do in this class (and many of the ECE/CS classes at CMU) will
-involve a (Unix) terminal one way or another. If you don't have a working
+involve a (bash) terminal one way or another. If you don't have a working
 terminal environment, this page will serve to help you with that.
 
 If you already have a terminal you like/have been using, go ahead and skip this
@@ -11,8 +11,8 @@ Before we begin, go to the setup for your operating system:
 - [Windows](#windows)
 
 # Mac OS
-As Mac OS is already a Unix system, you should already have a terminal ready to
-go at `Applications/Utilities/Terminal` (or type `terminal` into Spotlight to
+As Mac OS is already a Unix system, you should already have a terminal emulator 
+ready to go at `Applications/Utilities/Terminal` (or type `terminal` into Spotlight to
 save some time).
 
 The builtin terminal is perfectly sufficient for your needs, but if you want to
@@ -28,7 +28,7 @@ menu and the first result should be the right one.
 If not, you are using the terminal already and don't need this guide.
 
 # Windows
-In the past, getting a Unix environment on Windows can be...troublesome.
+In the past, getting a bash environment on Windows can be...troublesome.
 Thankfully Microsoft has addressed this and added a Windows Subsystem for Linux
 (WSL).
 
@@ -49,5 +49,5 @@ into Powershell.
 That should be all you need to get a Unix terminal running on Windows.
 
 # Next step
-Now that you have a terminal, we can go ahead and [set up X11
+Now that you have a terminal emulator, we can go ahead and [set up X11
 forwarding](Setting-up-X11-forwarding).
