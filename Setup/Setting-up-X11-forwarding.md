@@ -3,9 +3,6 @@ over SSH. Because this class makes extensive use of VCS's waveform viewer and
 Quartus (both of which are GUIs), being able to use X11 forwarding when working
 remotely can be extremely convenient.
 
-Like the [previous page](Getting-a-terminal), if you already have X11
-forwarding set up go ahead and give this page a skip.
-
 Once you've set up X11 on your computer, turn on X11 forwarding using the `-Y`
 option such that your SSH command is so:
 ```bash
