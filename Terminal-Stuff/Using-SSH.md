@@ -10,7 +10,7 @@ you can only use these by doing either of the following:
 This page is geared to help you with the latter solution.
 
 ## SSHing into an ECE machine
-### The fast and painless way
+### Creating aliases
 Follow the guidance on [this page](Creating-SSH-shortcuts) to set up SSH
 shortcuts. Then to SSH all you have to do is type
 ```bash
@@ -22,7 +22,7 @@ ssh ece.campus
 ```
 To skip having to type your password twice.
 
-### The long and painful way
+### The manual way
 If you are on campus wifi, or on the campus VPN then you should be able to SSH
 with
 ```bash
