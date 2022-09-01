@@ -71,9 +71,7 @@ ssh ece
 ```
 Will actually SSH into the ECE machines. Note that these machines are only available on the CMU domain, so if you are off campus, you must [VPN in](Working-Off-Campus).
 
-```bash
-ssh ece.campus
-```
+Also note that the ECE machines are shared machines, so you may want to create aliases to a few of the machines if one us busy.
 
 ## Resolving permission errors on .ssh/config
 You may run into a problem where trying to SSH gives an error like
