@@ -11,7 +11,7 @@ Before we begin, go to the setup for your operating system:
 - [Windows](#windows)
 
 # Mac OS
-As Mac OS is already a Unix system, you should already have a terminal emulator 
+As Mac OS is already a POSIX compliant system, you should already have a terminal emulator 
 ready to go at `Applications/Utilities/Terminal` (or type `terminal` into Spotlight to
 save some time).
 
