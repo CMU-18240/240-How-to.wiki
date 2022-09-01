@@ -13,7 +13,7 @@ The builtin terminal emulator is perfectly sufficient for your needs, but if you
 # GNU/Linux and other Unix-like systems
 Assuming you are using a Desktop environment, you already have a perfectly functional terminal emulator. Simply search for `terminal` in your application menu and the first result should be the right one.
 
-If not, you are using the terminal already and don't need this guide.
+If not, you are using the terminal already and don't need this part of the guide.
 
 # Windows
 In the past, getting a bash environment on Windows can be...troublesome. Thankfully Microsoft has addressed this and added a Windows Subsystem for Linux (WSL).
