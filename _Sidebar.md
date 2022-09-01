@@ -23,7 +23,7 @@
 * [[Configuring folder permissions with FS]]
 * [[Expanding tabs to spaces in Vim]]
 * [[Resolving locale errors]]
-### SV Stuff
+### SystemVerilog (SV) Stuff
 * [[Using begin and end in SV]]
 * [[Breaking down long strings]]
 ### VCS
