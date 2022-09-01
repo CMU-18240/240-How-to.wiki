@@ -5,7 +5,7 @@ The reason why this may be useful is because you may have a file that has
 multiple testbenches/top-level modules. Running this simulation would cause
 *all* of these testbenches to run, which will likely break things or lead to
 nonsensical results. By following the steps here you no longer have to comment
-out all but one of your top-level modules (yay!).
+out all but one of your top-level modules.
 
 # Documented Method
 
