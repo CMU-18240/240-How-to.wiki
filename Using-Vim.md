@@ -15,6 +15,7 @@ See [here](https://stackoverflow.com/questions/11828270/how-do-i-exit-vim) and [
 * To exit the file, in normal mode, type :q and press enter.
      * You can both save and exit at the same type by typing :wq and pressing enter in normal mode
 With this, you know how to use vim at a very basic level. To find more commands, you can either use this resource: https://vim.rtorr.com/ or use google.
+* [[Expanding tabs to spaces in Vim]]
 
 ## Syntax Highlighting
 Due to the old Vim version on the ECE machines (7.4), Vim does not have syntax highlighting for SystemVerilog. We can add this functionality by executing the following commands:
