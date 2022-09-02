@@ -44,16 +44,8 @@ Vim and Emacs are the two main text editors installed on the Andrew File System 
 We would encourage you to try both and see which you prefer. Most of this is a user preference.
 
 ## Vim:
-* To use vim to edit a file, run vim [file-name]
-     * This will open up the file in the terminal.
-* The default mode of vim is normal mode. In this mode, you cannot edit the file.
-* To edit the file, press the i key. This puts you into insert mode, where you can edit the file as normal.
-     * To return to normal mode, press the Esc key.
-* To navigate the file,  use the hjkl keys or the arrow keys.
-* To save, in normal mode, type :w and press enter.
-* To exit the file, in normal mode, type :q and press enter.
-     * You can both save and exit at the same type by typing :wq and pressing enter in normal mode
-With this, you know how to use vim at a very basic level. To find more commands, you can either use this resource: https://vim.rtorr.com/ or use google.
+
+Look [here](Using-Vim).
 
 ## Emacs:
 * To use emacs to edit a file, run emacs [file-name]
