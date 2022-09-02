@@ -4,6 +4,9 @@ Vim is a very powerful editor that is installed on nearly every Unix-like machin
 ## How do I exit vim?
 See [here](https://stackoverflow.com/questions/11828270/how-do-i-exit-vim) and [here](https://github.com/hakluke/how-to-exit-vim)
 
+## Other Tips and Tricks
+
+
 ## Syntax Highlighting
 Due to the old Vim version on the ECE machines (7.4), Vim does not have syntax highlighting for SystemVerilog. We can add this functionality by executing the following commands:
 1. Create the required directories:
