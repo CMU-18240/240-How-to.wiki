@@ -1,4 +1,4 @@
-Here are a bunch of SystemVerilog Resources in no particular Order:
+Here are a bunch of SystemVerilog Resources in no particular order:
 
 * https://hdlbits.01xz.net/wiki/Main_Page
 * https://users.ece.cmu.edu/~jhoe/course/ece447/S09handouts/LV.pdf
