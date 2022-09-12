@@ -12,7 +12,7 @@ if [ -f $HOME/.bashrc ]; then
     source $HOME/.bashrc
 fi
 ```
-3. Edit your `.bashrc` with `vim ~/.bashrc` and add the following:
+3. Edit your `~/.bashrc` and add the following:
 ```
 source /afs/ece.cmu.edu/class/ece240/bin/setup_240
 ```
