@@ -26,6 +26,7 @@
 ### SystemVerilog (SV) Stuff
 * [[Using begin and end in SV]]
 * [[Breaking down long strings]]
+* [[SystemVerilog Resources]]
 ### VCS
 * [[Compiling and Simulating with VCS]]
 * [[Simulating a single module]]
