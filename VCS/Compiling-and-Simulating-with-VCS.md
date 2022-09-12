@@ -11,8 +11,10 @@ vcs -sverilog [-otherflags] <filename>.sv
 If you get sick of specifying -sverilog or other flags, you can place an alias
 in your `.bashrc` file such as:
 ```bash
-alias vcs='vcs -q -nc -sverilog'
+alias vcs240="vcs -sverilog -R +lint=all -debug_access+all"
 ```
+
+And you can use `vcs240`
 
 `vcs -help` shows you other available flags. Some useful ones are:
 * -q &rarr; quiet mode, display less output
