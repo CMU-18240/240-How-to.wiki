@@ -5,7 +5,7 @@ have to add these programs to your `PATH`.
 
 1. First, **SSH into an ECE machine**. If you did the previous step in setup,
    this should be easy-peasy.
-2. Edit your `.bash_profile` using `vim ~/.bash_profile` and add the following
+2. Edit your `~/.bash_profile` and add the following
    to the *top* of the file:
 ```
 if [ -f $HOME/.bashrc ]; then
