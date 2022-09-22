@@ -1,7 +1,12 @@
 Many things can go wrong when setting up your 240 environment for the first time. Over the years, we have collated a bunch of Frequently Asked Questions (FAQs). Do take a look at this before asking questions on Piazza!
 
 ### Table of Contents
-1. [When is the last time I can submit an assignment?](#q1)
+1. [SSH](#q1)
+   1. [Question 1](#q1)
+   2. [Question 1](#q1)
+   3. [Question 1](#q1)
+2. [Section 2](#q1)
+3. [Section 3](#q1)
 
 <a name="q1"></a>
 #### When is the last time I can submit an assignment?
