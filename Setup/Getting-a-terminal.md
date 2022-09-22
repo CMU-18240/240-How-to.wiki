@@ -25,7 +25,7 @@ If you're not too familiar with Linux/WSL, you probably just want to install WSL
 2. Type ```wsl --install``` into the Command Prompt and press enter.
 3. Restart your computer.
 4. Upon restart, your computer might automatically have an Ubuntu window open. If not, open your command prompt again and type `wsl`
-5. Configure your Ubuntu username and password
+5. Configure your Ubuntu username and password. Once that is done you should have a fully-functioning terminal!
 
 That should be all you need to get a Unix terminal running on Windows. The next time you need to access the terminal, open your command prompt and type `wsl`.
 
