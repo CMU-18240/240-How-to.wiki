@@ -18,17 +18,16 @@ If not, you are using the terminal already and don't need this part of the guide
 # Windows
 In the past, getting a bash environment on Windows can be...troublesome. Thankfully Microsoft has addressed this and added a Windows Subsystem for Linux (WSL).
 
-The [official guide linked here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) is fairly comprehensive, and should get you up and running to run Ubuntu on your machine.
+The [official guide linked here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) is fairly comprehensive, and should get WSL up and running on your machine with any custom configurations you might be interested in. 
 
-Here's an (abridged) guide:
-1. Hit the "Windows" key and type `powershell`.
-2. Click on the option to open "Windows PowerShell" *as an adminstrator*.
-3. Type ```Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux``` into Powershell.
-4. Restart your computer if prompted.
-5. Open up the Microsoft store, and search for "ubuntu".
-6. Install Ubuntu on your machine, open it up and proceed with the on-screen instructions.
+If you're not too familiar with Linux/WSL, you probably just want to install WSL 2 with the default Linux distribution Ubuntu. Here's an (abridged) guide:
+1. Hit the "Windows" Key, type `cmd` and open "Windows Command Prompt"
+2. Type ```wsl --install``` into the Command Prompt and press enter.
+3. Restart your computer.
+4. Upon restart, your computer might automatically have an Ubuntu window open. If not, open your command prompt again and type `wsl`
+5. Configure your Ubuntu username and password
 
-That should be all you need to get a Unix terminal running on Windows.
+That should be all you need to get a Unix terminal running on Windows. The next time you need to access the terminal, open your command prompt and type `wsl`.
 
 # Next step
 Now that you have a terminal emulator, we can go ahead and [set up X11 forwarding](Setting-up-X11-forwarding).
