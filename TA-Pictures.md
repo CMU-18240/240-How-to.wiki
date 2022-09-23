@@ -1,10 +1,11 @@
-## Your Spring 2021 TAs
+## Your Fall 2022 TAs
 | | | | |
 |-|-|-|-|
-Aleksander | ![Aleksander Tarczynski](img_staff/TA_AleksanderTarczynski.jpg) | Ali      | ![Ali Hoffmann](img_staff/TA_AlisonHoffmann.jpg)
-Angel      | ![Angel Peprah](img_staff/TA_AngelPeprah.jpg)                   | CJ       | ![Christopher Hess](img_staff/TA_CJHess.jpg)
-Claire     | ![Claire Hu](img_staff/TA_ClaireHu.png)                         | James    | ![James Nguyen](img_staff/TA_James_Nguyen.jpg)
-Jeremy     | ![Jeremy Dropkin](img_staff/TA_JeremyDropkin.jpg)               | Jonathan | ![Jonathan Ke](img_staff/TA_JonathanKe.jpg)
-Lisa       | ![Lisa Mishra](img_staff/TA_LisaMishra.jpg)                     | Nadine   | ![Nadine Bao](img_staff/TA_NadineBao.jpg)
-Tess       | ![Tess Chan](img_staff/TA_TessChan.jpg)                         | Thomas   | ![Thomas DeLauro](img_staff/TA_ThomasDeLauro.jpg)
-Yuchi      | ![Yuchi Zhang](img_staff/TA_YuchiZhang.jpg)                     | Ziyi     | ![Z](img_staff/TA_ZiyiZuo.jpg)
+Ali        | ![Ali Hoffman](img_staff/TA_AliHoffmann.jpeg)             | Alvin       | ![Alvin Zou](img_staff/TA_AlvinZou.jpg)
+Ben        |                                                           | Caroline    | ![Caroline Kasuba](img_staff/TA_CarolineKasuba.jpg)
+Chris      | ![Chris Talbot](img_staff/TA_ChrisTalbot.png)             | Christopher | ![Christopher Porco](img_staff/TA_ChristopherPorco.jpg)
+Claire     | ![Claire Hu](img_staff/TA_ClaireHu.jpg)                   | Eric        | ![Eric Cheng](img_staff/TA_EricCheng.jpg)
+Gustav     | ![Gustav Hansen](img_staff/TA_GustavHansen.jpg)           | Joshua      | ![Joshua Cheng](img_staff/TA_JoshuaCheng.jpg)
+Navod      | ![Navod Jayawardhane](img_staff/TA_NavodJayawardhane.jpg) | Paa Nii     | ![Paa Nii](img_staff/TA_PaaNii.jpg)
+Rashi      | ![Rashi Kejriwal](img_staff/TA_RashiKejriwal.jpg)         | Thomas      | 
+Zach       | ![Zach Mason](img_staff/TA_ZachMason.jpg)                 |             |  
