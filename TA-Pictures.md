@@ -6,6 +6,6 @@ Ben        |                                                           | Carolin
 Chris      | ![Chris Talbot](img_staff/TA_ChrisTalbot.png)             | Christopher | ![Christopher Porco](img_staff/TA_ChristopherPorco.jpg)
 Claire     | ![Claire Hu](img_staff/TA_ClaireHu.jpg)                   | Eric        | ![Eric Cheng](img_staff/TA_EricCheng.jpg)
 Gustav     | ![Gustav Hansen](img_staff/TA_GustavHansen.jpg)           | Joshua      | ![Joshua Cheng](img_staff/TA_JoshuaCheng.jpg)
-Navod      | ![Navod Jayawardhane](img_staff/TA_NavodJayawardhane.jpg) | Paa Nii     | ![Paa Nii](img_staff/TA_PaaNii.jpg)
-Rashi      | ![Rashi Kejriwal](img_staff/TA_RashiKejriwal.jpg)         | Thomas      | 
-Zach       | ![Zach Mason](img_staff/TA_ZachMason.jpg)                 |             |  
+Navod      | ![Navod Jayawardhane](img_staff/TA_NavodJayawardhane.png) | Paa Nii     | ![Paa Nii](img_staff/TA_PaaNii.jpg)
+Rashi      | ![Rashi Kejriwal](img_staff/TA_RashiKejriwal.png)         | Thomas      | 
+Zach       | ![Zach Mason](img_staff/TA_ZachMason.jpeg)                |             |  
