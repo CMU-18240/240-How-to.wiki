@@ -33,6 +33,19 @@ YOUR_240_FOLDER can be found by typing the command `pwd` while in the folder tha
 7. If you type Cmd + Shift + P on Mac or Control + Shift + P on Windows, a command palette should pop up. Type SFTP into the palette and you should see the options "SFTP: Sync Local -> Remote" and "SFTP: Sync Remote -> Local". Choose the first to copy your local files to your remote directory. Choose the second if you want to sync your remote files to your local directory. 
 8. If you edit a file in your SFTP connected directory, the changes will automatically be written to the remote directory. Try it! In your local directory, using VSCode, create a test.txt file and write `hello world`. Now ssh into your ECE directory and go to the remote path you specified above. You should see a new file called test.txt! 
 
+## Using Remote SSH on VS Code
+1. Install extension: https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh
+2. Once that is installed, click the Remote Explorer icon on the side panel. A (empty) list of SSH targets should appear. 
+3. Click the plus button next to the SSH TARGETS label to add a new target.
+4. Type in your regular ssh command (`ssh <andrewID>@ece0XX.ece.local.cmu.edu`, where XX is some number between 00 and 31)
+5. Select which SSH config file you want to update (you probably want to select the user one)
+6. Select Linux as the remote platform and log in using your password
+7. You should be logged into your account through VSCode.
+
+Under the explorer, you can open a remote folder to see your remote directories through your sidebar. This will probably help you navigate through your files more easily. If you want to open a remote terminal, simply click the terminal tab and choose "new terminal". 
+
+**Do note that there have been reports that this method causes bloat in your AFS directory due to VSCode server files.** If you find yourself unable to log in through VSCode, log in through some other means (such as your terminal). In your home directory, run the command `ls -a` to list all visible and hidden files. There should be a directory called `.vscode-server`. Deleting the directory using the command `rm -r .vscode-server` may help. **Make sure you are in your AFS home directory** before running the command. 
+
 ## Using SSHFS on VS Code
 1. Install plug-in: https://marketplace.visualstudio.com/items?itemName=Kelvin.vscode-sshfs
 2. Open the command pallet (Ctrl + Shift + p) and select "SSH FS: Create a SSH FS configuration"
