@@ -23,13 +23,13 @@ Execute Quartus
 ```bash
 quartus &
 ```
-A splash screen should appear
+A window should appear, with a splash screen in the middle
 
 ![Quartus splash screen](img/quartus_start.png)
 
-1. Click "Create New Project." A project is a collection of all files,
+1. Click "New Project Wizard". A project is a collection of all files,
    databases, and information about your design.
-2. On Directory, Name, Top-Level Entity [page 1 of 5], do the following:
+2. On Directory, Name, Top-Level Entity [page 1 of 6], do the following:
    * Set the working directory to the folder you want your project to reside in
    * Name the project something reasonable
    * Name the Top-Level Entity *exactly* the same as your top module. The
@@ -37,11 +37,12 @@ A splash screen should appear
      design. Beware that this name must match the name of your SystemVerilog
      module exactly; **case matters**.
    * Click Next
-3. On Add Files [page 2 of 5], do the following:
+2. On Project Type [page 2 of 6], select Empty Project.
+3. On Add Files [page 3 of 6], do the following:
    * Click the ellipsis "..." and select all relevant .sv files.
    * Click Open
    * Click Add
-4. On Family & Device Settings [page 3 of 5], do the following:
+4. On Family & Device Settings [page 4 of 6], do the following:
    * Under the Device Family section, change the Family to Cyclone IV E
    * Under the "Show in 'Available devices'" list section, type **EP4CE115F29C7**
      into the Name filter. This device name is super important (i.e. your design
@@ -49,7 +50,7 @@ A splash screen should appear
    * Click the **EP4115F29C7** device under the Available devices section to
      select it.
    * Click Next
-5. On EDA Tool Settings [page 4 of 5] and Summary [page 5 of 5], do the
+5. On EDA Tool Settings [page 5 of 6] and Summary [page 6 of 6], do the
 following:
    * Don't make any changes here
    * Click Next
