@@ -1,0 +1,1 @@
+There is an extension available in VSCode for highlighting RISC240 code syntax. You can find it [here](https://marketplace.visualstudio.com/items?itemName=bwgraham.risc240). 
