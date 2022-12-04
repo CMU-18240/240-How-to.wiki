@@ -32,6 +32,7 @@
 * [[Simulating a single module]]
 * [[Waveform viewer]]
 * [[What is this error about BAD Quad]]
+* [[RISC240 Extension for VSCode]]
 ### Quartus
 * [[Creating a new project]]
 * [[Useful things to know]]
