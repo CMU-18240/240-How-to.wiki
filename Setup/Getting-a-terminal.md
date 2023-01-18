@@ -5,6 +5,8 @@ Before we begin, go to the setup for your operating system:
 - [GNU/Linux and other Unix-like systems](#gnulinux-and-other-unix-like-systems)
 - [Windows](#windows)
 
+It would also be helpful to setup process to briefly go over the [introduction to using Vim](Using-Vim). 
+
 # Mac OS
 As Mac OS is already a POSIX compliant system, you should already have a terminal emulator ready to go at `Applications/Utilities/Terminal` (or type `terminal` into Spotlight to save some time).
 
