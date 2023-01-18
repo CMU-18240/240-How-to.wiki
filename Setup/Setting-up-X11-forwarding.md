@@ -39,7 +39,11 @@ MobaXTerm is probably the most straightforward X11 client to use. Open the link 
 
 Once MobaXTerm is installed, start it and select the session button on the top left of the window. Select SSH, type in the Remote host (`ece0xx.ece.local.cmu.edu`) and specify username (your andrewID). Double check the Advanced SSH settings and make sure X-11 Forwarding is checked. Press OK to create the user session. 
 
+**Note:** The `XX` in `ece0XX.ece...` is a number between `00` and `31`, inclusive. These are the available ECE machines you can SSH into. 
+
 Once that is done, you should be able to select the ECE machine session from the sidebar. Double clicking it will start your SSH session with X-11 Forwarding enabled. 
+
+**Also Note:** You need to be connected to the campus WiFi, or connected to the [CMU AnyConnect VPN](https://www.cmu.edu/computing/services/endpoint/network-access/vpn/), in order to SSH into the ECE machines. 
 
 ## VcXsrv
 
