@@ -43,7 +43,7 @@ Once MobaXTerm is installed, start it and select the session button on the top l
 
 Once that is done, you should be able to select the ECE machine session from the sidebar. Double clicking it will start your SSH session with X-11 Forwarding enabled. 
 
-**Also Note:** You need to be connected to the campus WiFi, or connected to the [CMU AnyConnect VPN](https://www.cmu.edu/computing/services/endpoint/network-access/vpn/), in order to SSH into the ECE machines. 
+**Also Note:** You need to be connected to the campus WiFi, or connected to the [CMU AnyConnect VPN](Working-Off-Campus) if off-campus, in order to SSH into the ECE machines. 
 
 ## VcXsrv
 
