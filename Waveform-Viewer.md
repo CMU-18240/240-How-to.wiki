@@ -59,7 +59,7 @@ Environment).
    Wave View
 3. Run the simulation in any of the mentioned three ways
 
-## Recompiling files within DVE
+## Recompiling within the waveform viewer
 It may be easier in some cases to recompile your code from within the waveform 
 viewer without having to open it with a new executable. This may save you time 
 and configuration headaches.
