@@ -16,6 +16,7 @@ Below is a table with the list of TA office hours for the semester (Spring '23).
 
 ### Location/Queue
 TA Office Hours will be held in the 1300 wing of HH.  Find them in one of the coves.
+
 The queue can be found here: [https://ohq.eberly.cmu.edu/](https://ohq.eberly.cmu.edu/)
 
 ### Lab office hours
