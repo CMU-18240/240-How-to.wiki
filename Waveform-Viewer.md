@@ -61,8 +61,7 @@ Environment).
 
 ## Recompiling within the waveform viewer
 It may be easier in some cases to recompile your code from within the waveform 
-viewer without having to open it with a new executable. This may save you time 
-and configuration headaches.
+viewer without having to open it with a new executable compiled externally.
 1. Click Simulator &rarr; Rebuild and Start.
 2. In the popup window titled "Simulation Setup," check the "Custom command" 
 option
