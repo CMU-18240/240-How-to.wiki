@@ -59,9 +59,25 @@ Environment).
    Wave View
 3. Run the simulation in any of the mentioned three ways
 
+## Recompiling files within DVE
+It may be easier in some cases to recompile your code from within the waveform 
+viewer without having to open it with a new executable. This may save you time 
+and configuration headaches.
+1. Click Simulator &rarr; Rebuild and Start.
+2. In the popup window titled "Simulation Setup," check the "Custom command" 
+option
+3. Enter your compilation command in the custom command box, which is likely of
+the form: `vcs -sverilog -debug <filename>.sv`
+4. Either use the "Browse" button or type the directory you wish this command
+to be run in. Ensure that the filenames/paths in step 3 are relative to this
+directory.
+5. Ensure the Action on OK option is set to "Rebuild and Start" and click "OK."
+6. You will receive compilation messages at the bottom of the primary DVE
+window. After compilation completes, you can execute the new simulation.
+
 ## Saving signals across sessions
 You may find it irritating to have to close the waveform viewer, recompile your
-code, and readd the signals you were looking at. Thankfully you can save the set
+code, and read the signals you were looking at. Thankfully you can save the set
 of signals viewed on the waveform viewer to load later.
 1. On the waveform viewer window (not the DVE window with the individual panes),
    click File &rarr; Save Session.
