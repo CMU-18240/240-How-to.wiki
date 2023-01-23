@@ -21,7 +21,8 @@ The queue can be found here: [https://ohq.eberly.cmu.edu/](https://ohq.eberly.cm
 
 ### Lab Office Hours
 Lab office hours are where students can ask lab-specific questions or get
-checkoffs completed outside of their scheduled lab time. These will be held in HH 1305.
+checkoffs completed outside of their scheduled lab time. These will be held in HH 1305 on
+days with scheduled labs.
 | Day       | Time              | TA                |
 |-----------|-------------------|-------------------|
 | Tuesday   | 6:00pm - 7:00pm   | Gustav & Yu-Ching |
