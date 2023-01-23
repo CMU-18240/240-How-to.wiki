@@ -19,7 +19,7 @@ TA Office Hours will be held in the 1300 wing of HH.  Find them in one of the co
 
 The queue can be found here: [https://ohq.eberly.cmu.edu/](https://ohq.eberly.cmu.edu/)
 
-### Lab office hours
+### Lab Office Hours
 Lab office hours are where students can ask lab-specific questions or get
 checkoffs completed outside of their scheduled lab time. These will be held in HH 1305.
 | Day       | Time              | TA                |
