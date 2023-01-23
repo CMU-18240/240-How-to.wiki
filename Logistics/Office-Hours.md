@@ -18,8 +18,8 @@ Below is a table with the list of TA office hours for the semester (Spring '23).
 TA Office Hours will be held in the 1300 wing of HH.  Find them in one of the coves.
 
 ### Lab office hours
-There are lab office hours where students can ask lab-specific questions or get
-checkoffs completed outside of their scheduled lab time.
+Lab office hours are where students can ask lab-specific questions or get
+checkoffs completed outside of their scheduled lab time. These will be held in HH 1305.
 | Day       | Time              | TA                |
 |-----------|-------------------|-------------------|
 | Tuesday   | 6:00pm - 7:00pm   | Gustav & Yu-Ching |
