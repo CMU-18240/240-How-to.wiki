@@ -1,11 +1,9 @@
 ## Your Fall 2022 TAs
 | | | | |
 |-|-|-|-|
-Ben         | ![BS](img_staff/TA_BenSun.jpg)        | Caroline    | 
-![CarolineKasuba](https://user-images.githubusercontent.com/75442685/214431407-42a86b89-c27c-46eb-982f-c48d42dfadf6.jpg)
+Ben         | ![BS](img_staff/TA_BenSun.jpg)        | Caroline    | ![CarolineKasuba](https://user-images.githubusercontent.com/75442685/214431407-42a86b89-c27c-46eb-982f-c48d42dfadf6.jpg)
 
-Christopher | ![ChristopherPorco](https://user-images.githubusercontent.com/75442685/214430671-e25c4f93-0fa5-477b-9613-07d31cfc1b04.jpg)
-  | Claire      | ![CH](s23_img/ClaireHu.jpg)
+Christopher | ![ChristopherPorco](https://user-images.githubusercontent.com/75442685/214431493-3ab67a52-279e-4a46-ad9f-fe0b49e26a33.jpg) | Claire      | ![CH](s23_img/ClaireHu.jpg)
 David       | ![DP](s23_img/DavidPeng.jpg)          | Gustav      | ![GH](s23_img/GustavHansen.jpg)
 Jessie      | ![JF](s23_img/JessieFan.png)          | Jimmy       | ![JZ](s23_img/JimmyZhou.jpg)
 Joshua      | ![JC](s23_img/JoshuaCheng.jpg)        | Navod       | ![NJ](s23_img/NavodJayawardhane.png)
