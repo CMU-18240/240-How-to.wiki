@@ -1,11 +1,11 @@
 ## Your Fall 2022 TAs
 | | | | |
 |-|-|-|-|
-Caroline   | ![Ali Hoffman](img_staff/TA_AliHoffmann.jpeg)             | Alvin       | ![Alvin Zou](img_staff/TA_AlvinZou.jpg)
-Ben        | ![Ben Sun](img_staff/TA_BenSun.jpg)                       | Caroline    | ![Caroline Kasuba](img_staff/TA_CarolineKasuba.jpg)
-Chris      | ![Chris Talbot](img_staff/TA_ChrisTalbot.jpg)             | Christopher | ![Christopher Porco](img_staff/TA_ChristopherPorco.jpg)
-Claire     | ![Claire Hu](img_staff/TA_ClaireHu.jpg)                   | Eric        | ![Eric Cheng](img_staff/TA_EricCheng.jpg)
-Gustav     | ![Gustav Hansen](img_staff/TA_GustavHansen.jpg)           | Joshua      | ![Joshua Cheng](img_staff/TA_JoshuaCheng.jpg)
-Navod      | ![Navod Jayawardhane](img_staff/TA_NavodJayawardhane.png) | Paa Nii     | ![Paa Nii](img_staff/TA_PaaNii.jpg)
-Rashi      | ![Rashi Kejriwal](img_staff/TA_RashiKejriwal.png)         | Thomas      | ![Thomas Kang](img_staff/TA_ThomasKang.jpeg)
-Zach       | ![Zach Mason](img_staff/TA_ZachMason.jpeg)                |             |  
+Ben         | ![BS](img_staff/TA_BenSun.jpg)        | Caroline    | ![CK](s23_img/CarolineKasuba.jpg)
+Christopher | ![CP](s23_img/ChristopherPorco.jpg)   | Claire      | ![CH](s23_img/ClaireHu.jpg)
+David       | ![DP](s23_img/DavidPeng.jpg)          | Gustav      | ![GH](s23_img/GustavHansen.jpg)
+Jessie      | ![JF](s23_img/JessieFan.png)          | Jimmy       | ![JZ](s23_img/JimmyZhou.jpg)
+Joshua      | ![JC](s23_img/JoshuaCheng.jpg)        | Navod       | ![NJ](s23_img/NavodJayawardhane.png)
+Nicole      | ![NF](s23_img/NicoleFeng.png)         | Rashi       | ![RK](s23_img/RashiKejriwal.jpg)
+Thomas      | ![TK](s23_img/ThomasKang.jpg)         | Ying        | ![YM](s23_img/YingMeng.jpg)
+Yu-Ching    | ![YW](s23_img/YuChingWu.jpg)          | Zach        | ![ZM](s23_img/ZachMason.jpg)
