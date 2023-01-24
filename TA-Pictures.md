@@ -1,7 +1,8 @@
 ## Your Fall 2022 TAs
 | | | | |
 |-|-|-|-|
-Ben         | ![BS](img_staff/TA_BenSun.jpg)        | Caroline    | ![CarolineKasuba](https://user-images.githubusercontent.com/75442685/214430561-98cd9b7a-8813-4ad4-b05a-3d5e64e8896d.jpg)
+Ben         | ![BS](img_staff/TA_BenSun.jpg)        | Caroline    | 
+![CarolineKasuba](https://user-images.githubusercontent.com/75442685/214431407-42a86b89-c27c-46eb-982f-c48d42dfadf6.jpg)
 
 Christopher | ![ChristopherPorco](https://user-images.githubusercontent.com/75442685/214430671-e25c4f93-0fa5-477b-9613-07d31cfc1b04.jpg)
   | Claire      | ![CH](s23_img/ClaireHu.jpg)
