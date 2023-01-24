@@ -1,12 +1,11 @@
-## Your Fall 2022 TAs
+## Your Spring 2023 TAs
 | | | | |
 |-|-|-|-|
-Ben         | ![BS](img_staff/TA_BenSun.jpg)        | Caroline    | ![CarolineKasuba](https://user-images.githubusercontent.com/75442685/214431407-42a86b89-c27c-46eb-982f-c48d42dfadf6.jpg)
-
-Christopher | ![ChristopherPorco](https://user-images.githubusercontent.com/75442685/214431493-3ab67a52-279e-4a46-ad9f-fe0b49e26a33.jpg) | Claire      | ![CH](s23_img/ClaireHu.jpg)
-David       | ![DP](s23_img/DavidPeng.jpg)          | Gustav      | ![GH](s23_img/GustavHansen.jpg)
-Jessie      | ![JF](s23_img/JessieFan.png)          | Jimmy       | ![JZ](s23_img/JimmyZhou.jpg)
-Joshua      | ![JC](s23_img/JoshuaCheng.jpg)        | Navod       | ![NJ](s23_img/NavodJayawardhane.png)
-Nicole      | ![NF](s23_img/NicoleFeng.png)         | Rashi       | ![RK](s23_img/RashiKejriwal.jpg)
-Thomas      | ![TK](s23_img/ThomasKang.jpg)         | Ying        | ![YM](s23_img/YingMeng.jpg)
-Yu-Ching    | ![YW](s23_img/YuChingWu.jpg)          | Zach        | ![ZM](s23_img/ZachMason.jpg)
+Ben         | ![BS](img_staff/TA_BenSun.jpg)            | Caroline    | ![CK](img_staff/TA_CarolineKasuba.jpg)
+Christopher | ![CP](img_staff/TA_ChristopherPorco.jpg)  | Claire      | ![CH](img_staff/TA_ClaireHu.jpg)
+David       | ![DP](img_staff/TA_DavidPeng.jpg)         | Gustav      | ![GH](img_staff/TA_GustavHansen.jpg)
+Jessie      | ![JF](img_staff/TA_JessieFan.png)         | Jimmy       | ![JZ](img_staff/TA_JimmyZhou.jpg)
+Joshua      | ![JC](img_staff/TA_JoshuaCheng.jpg)       | Navod       | ![NJ](img_staff/TA_NavodJayawardhane.png)
+Nicole      | ![NF](img_staff/TA_NicoleFeng.png)        | Rashi       | ![RK](img_staff/TA_RashiKejriwal.png)
+Thomas      | ![TK](img_staff/TA_ThomasKang.jpg)        | Ying        | ![YM](img_staff/TA_YingMeng.jpg)
+Yu-Ching    | ![YW](img_staff/TA_YuChingWu.jpg)         | Zach        | ![ZM](img_staff/TA_ZachMason.jpg)
