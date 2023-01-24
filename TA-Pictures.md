@@ -1,7 +1,7 @@
 ## Your Fall 2022 TAs
 | | | | |
 |-|-|-|-|
-Ali        | ![Ali Hoffman](img_staff/TA_AliHoffmann.jpeg)             | Alvin       | ![Alvin Zou](img_staff/TA_AlvinZou.jpg)
+Caroline   | ![Ali Hoffman](img_staff/TA_AliHoffmann.jpeg)             | Alvin       | ![Alvin Zou](img_staff/TA_AlvinZou.jpg)
 Ben        | ![Ben Sun](img_staff/TA_BenSun.jpg)                       | Caroline    | ![Caroline Kasuba](img_staff/TA_CarolineKasuba.jpg)
 Chris      | ![Chris Talbot](img_staff/TA_ChrisTalbot.jpg)             | Christopher | ![Christopher Porco](img_staff/TA_ChristopherPorco.jpg)
 Claire     | ![Claire Hu](img_staff/TA_ClaireHu.jpg)                   | Eric        | ![Eric Cheng](img_staff/TA_EricCheng.jpg)
