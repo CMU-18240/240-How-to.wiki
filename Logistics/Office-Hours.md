@@ -26,9 +26,9 @@ checkoffs completed outside of their scheduled lab time. These will be held in H
 days with scheduled labs.
 | Day       | Time              | TA                |
 |-----------|-------------------|-------------------|
-| Tuesday   | 6:00pm - 7:00pm   | Gustav & Yu-Ching |
+| Tuesday   | 6:00pm - 7:00pm   | Claire & Gustav   |
 | Wednesday | 6:00pm - 7:00pm   | David & Ying      |
-| Thursday  | 6:00pm - 7:00pm   | Claire & Nicole   |
+| Thursday  | 6:00pm - 7:00pm   | Nicole & Yu-Ching |
 
 ## Prof Nace's Office Hours
 Prof Nace holds his office hours on Thursdays from 3:30-5:30pm. Just follow him from class to his office. Or, show up at his office (HH A206).
