@@ -16,7 +16,9 @@ Below is a table with the list of TA office hours for the semester (Spring '23).
 |           | 3:00pm - 4:00pm   | Joshua & Zach |
 
 ### Location/Queue
-TA Office Hours will be held in the 1300 wing of HH.  Find them in one of the coves.
+TA Office Hours will be held in the 1300 wing of HH.  Find them in one of the coves!
+
+**Note: Monday's office hours will be held in the ECE Undergrad Lounge (HH 1112)
 
 The queue can be found here: [https://ohq.eberly.cmu.edu/](https://ohq.eberly.cmu.edu/)
 
