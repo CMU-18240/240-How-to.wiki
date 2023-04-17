@@ -16,7 +16,9 @@ Below is a table with the list of TA office hours for the semester (Spring '23).
 |           | 3:00pm - 4:00pm   | Joshua & Zach |
 
 ### Location/Queue
-TA Office Hours will be held in the 1300 wing of HH.  Find them in one of the coves.
+TA Office Hours will be held in the 1300 wing of HH.  Find them in one of the coves!
+
+**Note: Monday's office hours will be held in the ECE Undergrad Lounge (HH 1112) due to space conflicts
 
 The queue can be found here: [https://ohq.eberly.cmu.edu/](https://ohq.eberly.cmu.edu/)
 
@@ -26,9 +28,9 @@ checkoffs completed outside of their scheduled lab time. These will be held in H
 days with scheduled labs.
 | Day       | Time              | TA                |
 |-----------|-------------------|-------------------|
-| Tuesday   | 6:00pm - 7:00pm   | Gustav & Yu-Ching |
+| Tuesday   | 6:00pm - 7:00pm   | Claire & Gustav   |
 | Wednesday | 6:00pm - 7:00pm   | David & Ying      |
-| Thursday  | 6:00pm - 7:00pm   | Claire & Nicole   |
+| Thursday  | 6:00pm - 7:00pm   | Nicole & Yu-Ching |
 
 ## Prof Nace's Office Hours
 Prof Nace holds his office hours on Thursdays from 3:30-5:30pm. Just follow him from class to his office. Or, show up at his office (HH A206).
