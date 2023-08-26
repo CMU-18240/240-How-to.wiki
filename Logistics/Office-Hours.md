@@ -33,7 +33,7 @@ days with scheduled labs.
 | Thursday  | 6:00pm - 7:00pm   | Nicole & Yu-Ching |
 
 ## Prof Nace's Office Hours
-Prof Nace holds his office hours on Thursdays from 3:30-5:30pm. Just follow him from class to his office. Or, show up at his office (HH A206).
+Prof Nace's office hours are TBD. Just follow him from class to his office. Or, show up at his office (HH A206).
 
-## Prof Youssfi's Office Hours
-Prof Youssfi holds his office hours on Wednesdays from 4:00-5:00pm and Fridays from 2:00-4:00pm. They will be held in his office (HH A202).
+## Prof Zajdel's Office Hours
+Prof Zajdel's office hours are TBD. They will be held in his office (HH A210).
