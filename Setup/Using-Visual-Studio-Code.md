@@ -15,7 +15,7 @@ https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
 5. Save your `sftp.json` file as:
 ```json
 {
-    "name": "SOME NAME",
+    "name": "PICK_A_NAME",
     "host": "HOST",
     "protocol": "sftp",
     "port": 22,
