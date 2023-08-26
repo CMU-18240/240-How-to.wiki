@@ -32,7 +32,7 @@ https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
 Make sure you fill the `name`, `host`, `username`, and `remotePath` fields with
 the correct values for your uses. For the `host` field, you can use `unix.andrew.cmu.edu` or `ece0xx.ece.local.cmu.edu`. Unix will work VPN-free off-campus while ece will require a VPN connection.
 
-YOUR_240_FOLDER can be found by typing the command `pwd` while in the folder that you would like to use for 240.
+YOUR_240_FOLDER can be found by running the command `pwd` while in the remote directory that you would like to use for 240. 
 Feel free to add other filenames to the ignore field.
 
 6. Restart VSCode and navigate to the directory where the .vscode/sftp.json file you wrote above is contained within.
