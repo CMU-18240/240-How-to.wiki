@@ -53,7 +53,7 @@ So let's make these edits.
    countless seconds typing in an SSH hostname.
 3. In the previous step, don't forget to replace `XX` with a number between `00`
    and `31`, and also `$ANDREWID` with your own!
-4. Save and quit with `:wq`.
+4. Save and quit.
 
 You should now be able to use your SSH shortcuts. Note that these shortcuts
 **already have X11 forwarding enabled**, so no need to use the `-Y` flag.
