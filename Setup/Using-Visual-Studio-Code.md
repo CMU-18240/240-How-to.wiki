@@ -35,9 +35,14 @@ the correct values for your uses. For the `host` field, you can use `unix.andrew
 YOUR_240_FOLDER can be found by running the command `pwd` while in the remote directory that you would like to use for 240. 
 Feel free to add other filenames to the ignore field.
 
-6. Restart VSCode and navigate to the directory where the .vscode/sftp.json file you wrote above is contained within.
+6. Restart VSCode and open the directory where the .vscode/sftp.json file you wrote above is contained within.
 7. If you type Cmd + Shift + P on Mac or Control + Shift + P on Windows, a command palette should pop up. Type SFTP into the palette and you should see the options "SFTP: Sync Local -> Remote" and "SFTP: Sync Remote -> Local". Choose the first to copy your local files to your remote directory. Choose the second if you want to sync your remote files to your local directory. You can also sync by right clicking in the File Explorer pane, either on a specific folder to sync only that folder's contents or the whole directory by right clicking in the blank space at the bottom of the pane.
-8. If you edit a file in your SFTP connected directory, the changes will automatically be written to the remote directory. Try it! In your local directory, using VSCode, create a test.txt file and write `hello world`. Now ssh into your ECE directory and go to the remote path you specified above. You should see a new file called test.txt! 
+8. If you edit a file in your SFTP connected directory, the changes will automatically be written to the remote directory. Try it! In your local directory, using VSCode, create a test.txt file and write `hello world`. Now ssh into your ECE directory and go to the remote path you specified above. You should see a new file called test.txt!
+
+Notes:
+> For SFTP to properly sync the entire directory, it should be opened with File->Open Folder or using one of the corresponding links on the welcome page. At later stages in the course, syncs may take longer.
+
+> One workaround is by syncing only specific directories. You can do this by right clicking on a folder in the "Explorer" pane and then sync.
 
 ## Using Remote SSH on VS Code
 1. Install extension: https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh
