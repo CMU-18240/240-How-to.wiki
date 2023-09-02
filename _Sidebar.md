@@ -48,6 +48,3 @@
 ### [[Lab guidance]]
 
 ### [[Working off-campus]]
-
-### Archive
-* [[Getting-an-ECE-account]]
