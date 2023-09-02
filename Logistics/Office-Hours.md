@@ -5,7 +5,8 @@ Below is a table with the list of TA office hours for the semester (Fall '23).
 
 | Day       | Time              | TA           |
 |-----------|-------------------|--------------|
-| Monday    | TBD               | TBD          |
+| Monday    | 11:00-12:00       | Dane          |
+|           | 12:00-1:00        | Caroline     |
 | Wednesday | TBD               | TBD          |
 | Friday    | TBD               | TBD          |
 | Saturday  | TBD               | TBD          |
