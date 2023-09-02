@@ -5,17 +5,19 @@ Below is a table with the list of TA office hours for the semester (Fall '23).
 
 | Day       | Time              | TA           |
 |-----------|-------------------|--------------|
-| Monday    | 11:00-12:00       | Dane          |
-|           | 12:00-1:00        | Caroline     |
-| Wednesday | TBD               | TBD          |
-| Friday    | TBD               | TBD          |
-| Saturday  | TBD               | TBD          |
-| Sunday    | TBD               | TBD          |
+| Monday    | 11:00-12:00       | Dane         |
+|           | 12:00-13:00       | Caroline     |
+| Wednesday | 15:00-16:00       | William      |
+|           | 17:00-18:00       | Sid          |
+| Thursday  | 9:00-10:00        | Julia        |
+|           | 16:00-17:00       | Ben          |
+| Friday    | 15:00-16:00       | Jessie       |
+| Saturday  | 15:00-16:00       | Joshua       |
+| Sunday    | 14:00-15:00       | Yu-Ching     |
+|           | 15:00-16:00       | Zach         |
 
 ### Location/Queue
 TA Office Hours will be held in the 1300 wing of HH.  Find them in one of the coves!
-
-**Note: Monday morning office hours will be held in the ECE Undergrad Lounge (HH 1112) due to space conflicts
 
 The queue can be found here: [https://ohq.eberly.cmu.edu/](https://ohq.eberly.cmu.edu/)
 
@@ -25,12 +27,12 @@ checkoffs completed outside of their scheduled lab time. These will be held in H
 days with scheduled labs.
 | Day       | Time              | TA                |
 |-----------|-------------------|-------------------|
-| Tuesday   | 6:00pm - 7:00pm   | TBD               |
-| Wednesday | 6:00pm - 7:00pm   | TBD               |
-| Thursday  | 6:00pm - 7:00pm   | TBD               |
+| Tuesday   | 6:00pm - 7:00pm   | Mingkai, YJ       |
+| Wednesday | 6:00pm - 7:00pm   | Max, Trey         |
+| Thursday  | 6:00pm - 7:00pm   | David, Yu-Ching   |
 
 ## Prof Nace's Office Hours
-Prof Nace's office hours are TBD. Just follow him from class to his office. Or, show up at his office (HH A206).
+Prof Nace's office hours are 15:30-17:30 Thursdays. Just follow him from class to his office. Or, show up at his office (HH A206).
 
 ## Prof Zajdel's Office Hours
-Prof Zajdel's office hours are TBD. They will be held in his office (HH A210).
+Prof Zajdel's office hours are 16:00-17:00 Wednesday, 14:00-16:00 Friday. They will be held in his office (HH A202).
