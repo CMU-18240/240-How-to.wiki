@@ -28,14 +28,8 @@ fi
 ```
 4. Exit out of the SSH session, and SSH into an ECE machine again. (Or run `source ~/.bashrc`):
 
-To setup the handin240 script, type
-```
-init_handin240
-```
-You should see some stuff being downloaded. More information on the handin script [here](https://github.com/CMU-18240/240-How-to/wiki/Overview-of-handin240)
-
 If everything worked, you should be able to run all of the following:
-```bash
+```
 which vcs
 which quartus
 which handin240
@@ -43,6 +37,13 @@ which handin240
 and they should print out the path to these programs. If any of them print
 something along the lines of `/usr/bin/which: no ... in ...` then something
 wasn't set up correctly.
+
+5. Finally you should set up the 18240 handin script with 
+```
+init_handin240
+```
+You should see some stuff being downloaded. More information on the handin script [here](https://github.com/CMU-18240/240-How-to/wiki/Overview-of-handin240)
+
 
 # Next step
 You're done! That should be all the setup you need for work in 240. I recommend
