@@ -27,6 +27,7 @@ if [[ -r /afs/ece.cmu.edu/class/ece240 ]]; then
 fi
 ```
 4. Exit out of the SSH session, and SSH into an ECE machine again. (Or run `source ~/.bashrc`)
+Type `init_handin240`, you should see some stuff being downloaded.
 
 If everything worked, you should be able to run all of the following:
 ```bash
