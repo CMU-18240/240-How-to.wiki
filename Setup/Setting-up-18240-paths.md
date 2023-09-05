@@ -26,7 +26,7 @@ if [[ -r /afs/ece.cmu.edu/class/ece240 ]]; then
   # Feel free to add any other ECE-specific setup commands here
 fi
 ```
-4. Exit out of the SSH session, and SSH into an ECE machine again. (Or run `source ~/.bashrc`)
+4. Exit out of the SSH session, and SSH into an ECE machine again. (Or run `source ~/.bashrc`):
 To setup the handin240 script, type
 ```
 init_handin240
