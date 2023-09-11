@@ -5,16 +5,18 @@ Below is a table with the list of TA office hours for the semester (Fall '23).
 
 | Day       | Time              | TA           |
 |-----------|-------------------|--------------|
-| Monday    | 11:00-12:00       | Dane         |
+| Monday    | 10:00-11:00       | Sid          |     
+|           | 11:00-12:00       | Dane         |
 |           | 12:00-13:00       | Caroline     |
-| Wednesday | 15:00-16:00       | William      |
-|           | 17:00-18:00       | Sid          |
+| Wednesday | 16:00-17:00       | William      |
 | Thursday  | 9:00-10:00        | Julia        |
 |           | 16:00-17:00       | Ben          |
 | Friday    | 15:00-16:00       | Jessie       |
 | Saturday  | 15:00-16:00       | Joshua       |
 | Sunday    | 14:00-15:00       | Yu-Ching     |
+|           | 14:00-15:00       | YJ           |
 |           | 15:00-16:00       | Zach         |
+
 
 ### Location/Queue
 TA Office Hours will be held in the 1300 wing of HH.  Find them in one of the coves!
