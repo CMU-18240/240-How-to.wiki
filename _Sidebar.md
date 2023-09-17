@@ -10,6 +10,7 @@
 * [[Setting up 18240 paths]]
 * [[Git for Beginners]]
 * [[Terminal for Beginners]]
+* [[Full AFS Space Issue]]
 ### Text Editor Stuff
 * [[Using Sublime Text 3]]
 * [[Using Visual Studio Code]]
