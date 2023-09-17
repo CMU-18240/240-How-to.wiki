@@ -11,7 +11,7 @@ Most likely, you will see some cache files from Firefox or Chrome. It will look 
 ./.cache/mozilla/firefox/
 ```
 
-If you use sftp with vscode, it will generate some files which will take up quite a lot of space. You can safely remove the files with the rm command. Note that the "~/" means your HOME directory.
+If you use sftp with vscode, it will generate some files which will take up quite a lot of space. You can safely remove the files with the rm command. Note that the "~/" means your HOME directory. 
 ```
 rm -r ~/.vscode
 rm -r ~/.vscode-server
