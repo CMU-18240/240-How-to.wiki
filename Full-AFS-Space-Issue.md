@@ -1,3 +1,5 @@
+More information about the AFS space can be found [here](https://www.cmu.edu/computing/services/comm-collab/collaboration/afs/how-to/index.html)
+
 If your afs space if full you can see which 20 files/directories are taking up the most space with 
 
 ```
