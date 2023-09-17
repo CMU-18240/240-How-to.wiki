@@ -9,14 +9,14 @@ Most likely, you will see some cache files from Firefox or Chrome. It will look 
 ./.cache/mozilla/firefox/
 ```
 
-If you use sftp with vscode, it will generate some files which will take up quite a lot of space. You can safely remove the files with the rm command
+If you use sftp with vscode, it will generate some files which will take up quite a lot of space. You can safely remove the files with the rm command. Note that the "~/" means your HOME directory.
 ```
 rm -r ~/.vscode
 rm -r ~/.vscode-server
 ```
-Note that the "~/" means your HOME directory.
 
-You also have around 20G in your private ECE space. If removing the large files/cached files did not solve the problem, you can move your files to your ece space using the mv command. Note that the -r flag is for moving folders.
+
+You also have around 20G in your private ECE space. If removing the large files/cached files did not solve the problem, you can move your files to your ece space using the mv command.
 ```
 mv -r ~/<path to files> /afs/ece.cmu.edu/usr/<andrewID>/<path to where you want to move it to>
 ```
