@@ -11,7 +11,7 @@
 * [[Git for Beginners]]
 * [[Terminal for Beginners]]
 * [[Full AFS Space Issue]]
-* [[Download to FPGA Failed]]
+* [[Downloading to FPGA Failed]]
 ### Text Editor Stuff
 * [[Using Sublime Text 3]]
 * [[Using Visual Studio Code]]
