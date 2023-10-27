@@ -5,13 +5,10 @@ Steps to take it failed to download to FPGA
     3. Turn the FPGA off and on again
     4. Unplug and replug the USB cable
     5. Restart Quartus
-    6. Mess with JTAG (see https://wiki.archlinux.org/title/Intel_Quartus_Prime#USB-Blaster_not_working)
-    7. Run jtagconfig 
-        a) If "no JTAG hardware available"
-            i) Type killall -9 jtagd
-            ii) Then, type jtagd
-        b) Otherwise, jtagd is unlikely to help
-    8. Try another computer
+    6. In terminal, type "killall -9 jtagd"
+    7. type "jtagd" to restart jtag
+    8. Try another FPGA
+    9. Try another computer
 
 If the lab computer couldn't connect to the FPGA make sure 
 
