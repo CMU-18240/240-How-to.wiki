@@ -1,4 +1,4 @@
-## Your Spring 2023 TAs
+## Your Fall 2023 TA
 | | | | |
 |-|-|-|-|
 Ben         | ![BS](F23_img/TA_BenSun.jpg)               | Caroline    | ![CK](img_staff/TA_CarolineKasuba_big.jpeg)
