@@ -1,7 +1,7 @@
 ## Your Fall 2023 TA
 | | | | |
 |-|-|-|-|
-Ben         | ![BS](F23_img/TA_BenSun.png)               | Caroline    | ![CK](img_staff/TA_CarolineKasuba_big.jpeg)
+Ben         | ![BS](F23_img/TA_BenSun.png)            | Caroline    | ![CK](img_staff/TA_CarolineKasuba_big.jpeg)
 Christopher | ![CP](F23_img/TA_ChristopherPorco.jpg)  | Claire      | ![CH](img_staff/TA_ClaireHu.jpg)
 David       | ![DP](F23_img/TA_DavidPeng.jpg)         | Gustav      | ![GH](img_staff/TA_GustavHansen.jpg)
 Jessie      | ![JF](F23_img/TA_JessieFan.png)         | Jimmy       | ![JZ](img_staff/TA_JimmyZhou.jpg)
