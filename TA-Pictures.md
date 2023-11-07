@@ -9,5 +9,5 @@ Mingkai| ![TA_MingkaiChen.JPG](https://github.com/CMU-18240/240-How-to/blob/mast
 Sid | ![TA_Sid.jpg](https://github.com/CMU-18240/240-How-to/blob/master/TA_Sid.jpg) | William| ![TA_WilliamShaw_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_WilliamShaw_big.jpg)
 YJ| ![TA_YJEum_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_YJEum_big.jpg) | Ying | ![TA_YingMeng_big.jpeg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_YingMeng_big.jpeg)
 Yu-Ching| ![TA_JessieFan.png](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JessieFan.png) | Zach | ![TA_ZachMason_big.jpeg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_ZachMason_big.jpeg)
-Prof.Zajdel | ![TomZajdel.png](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TomZajdel.png) | Prof.Nace | ![TA_ZachMason_big.jpeg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_ZachMason_big.jpeg)
+Prof.Zajdel | ![TomZajdel.png](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TomZajdel.png) | Prof.Nace | ![nace.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/nace.jpg)
 
