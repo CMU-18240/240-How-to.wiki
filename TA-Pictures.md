@@ -6,11 +6,8 @@ Dane | ![TA_DaneEngman_big.jpeg](https://github.com/CMU-18240/240-How-to/blob/ma
 Jessie | ![TA_JessieFan.png](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JessieFan.png) | Joshua | ![TA_JoshuaCheng_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JoshuaCheng_big.jpg)
 Julia| ![TA_JuliaAnitescu_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JuliaAnitescu_big.jpg) | Max| ![TA_MaxTang_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_MaxTang_big.jpg)
 Mingkai| ![TA_MingkaiChen.JPG](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_MingkaiChen.JPG) | Trey| ![TA_TreyWagner_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_TreyWagner_big.jpg)
-
-Jessie | ![TA_JessieFan.png](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JessieFan.png) | Joshua | ![TA_JoshuaCheng_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JoshuaCheng_big.jpg)
-
-Jessie | ![TA_JessieFan.png](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JessieFan.png) | Joshua | ![TA_JoshuaCheng_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JoshuaCheng_big.jpg)
-
-Jessie | ![TA_JessieFan.png](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JessieFan.png) | Joshua | ![TA_JoshuaCheng_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JoshuaCheng_big.jpg)
+Sid | ![TA_Sid.jpg](https://github.com/CMU-18240/240-How-to/blob/master/TA_Sid.jpg) | William| ![TA_WilliamShaw_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_WilliamShaw_big.jpg)
+YJ| ![TA_YJEum_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_YJEum_big.jpg) | Ying | ![TA_YingMeng_big.jpeg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_YingMeng_big.jpeg)
+Yu-Ching| ![TA_JessieFan.png](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JessieFan.png) | Joshua | ![TA_JoshuaCheng_big.jpg](https://github.com/CMU-18240/240-How-to/blob/master/F23_img/TA_JoshuaCheng_big.jpg)
 
 
