@@ -16,11 +16,6 @@ shortcuts. Then to SSH all you have to do is type
 ```bash
 ssh ece
 ```
-If you are on-campus wifi or VPN, then you can also type
-```bash
-ssh ece.campus
-```
-To skip having to type your password twice.
 
 ### The manual way
 You should be able to SSH into the ECE machines with
