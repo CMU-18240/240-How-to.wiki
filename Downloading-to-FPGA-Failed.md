@@ -12,5 +12,4 @@ Steps to take it failed to download to FPGA
 If the lab computer couldn't find the FPGA then
 
     1. Check to see if the device name is right (EP4CE115F29C7)
-    2. Check the small SW19 to the bottom left of the FPGA -> Make sure it is set to RUN instead of PROG
-    3. You did not log in to your afs space in terminal
+    2. You did not log in to your afs space in terminal
