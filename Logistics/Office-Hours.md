@@ -11,9 +11,9 @@ Below is a table with the list of TA office hours for the semester (Fall '23).
 | Thursday  | 14:00-15:00       | Dane         |
 | Friday    | 14:00-15:00       | Trey         |
 | Saturday  | 14:00-15:00       | Rishbah      |
-|           | 15:00-16:00       | Viktor       |
+|           | 15:00-16:00       | Victor       |
 | Sunday    | 14:00-15:00       | Yu-Ching     |
-|           | 14:00-15:00       | Ying         |
+|           | 15:00-16:00       | Ying         |
 
 
 ### Location/Queue
