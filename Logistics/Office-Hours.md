@@ -35,4 +35,4 @@ days with scheduled labs.
 Prof Nace's office hours are 14:00-16:00 Wednesdays (HH A206).
 
 ## Prof Youssfi's Office Hours
-Prof Zajdel's office hours are 11:00-12:00 Tues/Thursdays, 13:00-15:00 Fridays (HH A202).
+Prof Youssfi's office hours are 11:00-12:00 Tues/Thursdays, 13:00-15:00 Fridays (HH A202).
