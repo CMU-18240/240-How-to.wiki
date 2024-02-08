@@ -47,6 +47,8 @@
 * [[FAQs]]
 * [[Overview of handin240]]
 
-### [[Lab guidance]]
+### Lab Stuff
+* [[Lab guidance]]
+* [[Drawing System Diagrams]]
 
 ### [[Working off-campus]]
