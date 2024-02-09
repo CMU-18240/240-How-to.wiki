@@ -21,8 +21,8 @@ https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
     "port": 22,
     "username": "YOUR_ANDREWID",
     "remotePath": "YOUR_240_FOLDER",
-    "uploadOnSave": true
-    "downloadOnOpen": true
+    "uploadOnSave": true,
+    "downloadOnOpen": true,
     "ignore": [
         ".vscode",
         ".DS_Store"
