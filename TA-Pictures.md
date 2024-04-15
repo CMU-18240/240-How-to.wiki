@@ -8,5 +8,5 @@ William | ![TA_WilliamShaw_big.jpg](https://github.com/CMU-18240/240-How-to/blob
 Ying | <img src="https://github.com/CMU-18240/240-How-to/blob/master/S24_img/TA_YingMeng_big.jpg" width="200"> | Yu-Ching | <img src="https://github.com/CMU-18240/240-How-to/blob/master/S24_img/TA_YuChing.jpg" width="200"> 
 Jaehyun | <img src="https://github.com/CMU-18240/240-How-to/blob/master/S24_img/TA_JaehyunLim_big.jpeg" width="200"> | Lilly | <img src="https://github.com/CMU-18240/240-How-to/blob/master/S24_img/TA_LillyDas_big.jpg" width="200"> 
 Tristan | <img src="https://github.com/CMU-18240/240-How-to/blob/master/S24_img/TA_TristanLiu.png" width="200"> | Viktor | <img src="https://github.com/CMU-18240/240-How-to/blob/master/S24_img/TA_ViktorZayakov.jpeg" width="200">
-Prof.Nace | <img src="https://github.com/CMU-18240/240-How-to/blob/master/S24_img/nace.jpg" width="200">
+Rishabh | <img src="https://github.com/CMU-18240/240-How-to/blob/master/S24_img/TA_RishabhCowlagi_big.png" width="200"> | Prof.Nace | <img src="https://github.com/CMU-18240/240-How-to/blob/master/S24_img/nace.jpg" width="200">
 
