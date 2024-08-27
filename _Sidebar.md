@@ -12,6 +12,7 @@
 * [[Terminal for Beginners]]
 * [[Full AFS Space Issue]]
 * [[Downloading to FPGA Failed]]
+* [[Working off-campus]]
 ### Text Editor Stuff
 * [[Using Sublime Text 3]]
 * [[Using Visual Studio Code]]
@@ -50,5 +51,3 @@
 ### Lab Stuff
 * [[Lab guidance]]
 * [[Drawing System Diagrams]]
-
-### [[Working off-campus]]
