@@ -1,3 +1,5 @@
+You can install Quartus on Windows. However, only the first 2 projects (P0 and P1) use the FPGAs, so it's also okay to just use the lab computers. 
+
 # Installing quartus
 1. Download [Quartus Prime Lite Edition](https://fpgasoftware.intel.com/20.1/?edition=lite&platform=windows). You will need to create an Intel Account. Clicking the download button will lead you to create an account.
 
