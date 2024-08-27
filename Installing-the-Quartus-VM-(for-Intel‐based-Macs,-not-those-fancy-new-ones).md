@@ -1,5 +1,5 @@
 # On Mac (x86 Machines)
-If you are on a Mac, you will not be able to run Quartus natively. Instead, you'll need to run a VM image that we will provide. The image runs Debian 9 and already has Quartus installed and ready to run.
+If you are on a Mac, you will not be able to run Quartus natively. Instead, you'll need to run a VM image that we will provide. The image runs Debian 9 and already has Quartus installed and ready to run. This only works on macs that have an Intel chip and not an M(1,2,3,...) chip. You can also always use the lab machines, since you only need Quartus for P0 and P1. 
 
 **THE SUDO PASSWORD FOR THE IMAGE IS `341`**
 
