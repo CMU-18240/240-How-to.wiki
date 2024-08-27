@@ -40,10 +40,6 @@
 * [[Creating a new project]]
 * [[Useful things to know]]
 * [[Stormchaser Board]]
-* [[Installing Quartus on Windows]]
-### Quartus on Mac
-* [[Installing the Quartus VM]]
-* [[Quartus VM Troubles]]
 ### handin240
 * [[FAQs]]
 * [[Overview of handin240]]
@@ -51,3 +47,11 @@
 ### Lab Stuff
 * [[Lab guidance]]
 * [[Drawing System Diagrams]]
+
+### 341 Material
+* [[Setting up handin341]]
+#### Installing Quartus
+* See 240 Quartus Section for Basic Material
+* [[Installing Quartus on Windows]]
+* [[Installing the Quartus VM (for Intel-based Macs, not those fancy new ones]]
+* [[Quartus VM Troubles]]
