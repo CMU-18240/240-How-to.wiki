@@ -53,5 +53,5 @@
 #### Installing Quartus
 * See 240 Quartus Section for Basic Material
 * [[Installing Quartus on Windows]]
-* [[Installing the Quartus VM (for Intel-based Macs, not those fancy new ones)]]
+* [[Installing the Quartus VM (for Intel‐based Macs, not those fancy new ones)]]
 * [[Quartus VM Troubles]]
