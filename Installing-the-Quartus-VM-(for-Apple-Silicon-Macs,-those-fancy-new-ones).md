@@ -29,6 +29,10 @@ _Note: If you already have Parallels, you can just follow steps 5 and 6. Also st
 >> On my M2 Macbook Air with 16 GB of RAM, this is 4 processor cores and 12288 MB (12 GB) of RAM  
 >  
 > When booting, listen to the prompt asking you to `Press any key to load from CD/DVD`  
+> When you get to the `Activate Windows` page, select `I don't have a product key`  
+> Select `Windows 11 Pro` as the operating system to install  
+> When asked `Which type of installation do you want?`, choose `Custom`, not `Upgrade`  
+> When asked `Where do you want to install Windows?`, you should only have one `Drive` option. Make sure it's selected and click `Next`  
 > Go through a normal Windows install, you'll have to also create a Microsoft account if you don't have one  
 
 3. Install VMware Tools
