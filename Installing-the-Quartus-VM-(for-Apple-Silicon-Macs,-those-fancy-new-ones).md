@@ -37,8 +37,9 @@ _Note: If you already have Parallels, you can just follow steps 5 and 6. Also st
 
 3. Install VMware Tools
 
-> Select `Virtual Machine -> Install VMware Tools`, you may get a pop-up in Windows asking what to do, click it and choose `run setup.exe`. Then just follow the installation prompts  
->> The text may get very small at this point, simply restart the VM to apply the changes and the font will revert  
+> Select `Virtual Machine -> Install VMware Tools`  
+> A pop-up will occur in the bottom-right asking to select what to do with VMWare tools, click it and choose `run setup.exe`. Then just follow the installation prompts  
+>> The text may get very small at this point, simply say yes to the prompt asking to restart the VM to apply the changes and the font will revert  
 >  
 > After this, you'll have a shared clipboard between MacOS and the VM. You can copy in MacOS and paste in Windows using Ctrl+V  
   
