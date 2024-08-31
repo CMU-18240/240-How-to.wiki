@@ -61,12 +61,12 @@ _Note: If you already have Parallels, you can just follow steps 5 and 6. Also st
 > Also under individual files, download `Cyclone® V Device Support` to program the DE0-CV (18-341) and/or `Cyclone® IV Device Support` to program the DE2-115 (18-240)  
 > The file `QuartusLiteSetup-23.1std.1.993-windows.exe` should have been downloaded, double click this to begin installing  
 
-6. Install USB Blaster II Driver
-> Download [this](https://github.com/CMU-18240/240-How-to/blob/master/resources/usb-blaster-ii.zip) zip file in Windows and unzip it  
+6. Install USB Blaster Driver. 
+> Download [this](https://github.com/CMU-18240/240-How-to/blob/master/resources/USB-Blaster-ARM.zip) zip file in Windows and unzip it  
 >> You can also download it on Mac and just copy + paste if you setup VMware tools correctly  
 >  
 > Use the following instructions to disable Driver Signature Enforcement on your next start of Windows  
-> _This is necessary because we've modified the .inf file for the driver, but even if we didn't modify it we'd have to do this because Altera doesn't sign their drivers. 🙃_  
+> _This is necessary because Altera doesn't sign their drivers. 🙃_  
 >> Go to Settings -> System -> Recovery  
 >> In `Recovery Options -> Advanced startup` click on `Restart now`, then select `Restart now`  
 >> Select `Troubleshoot`  
@@ -75,14 +75,14 @@ _Note: If you already have Parallels, you can just follow steps 5 and 6. Also st
 >> Select `Restart`  
 >> Press `7` for `Disable driver signature enforcement`  
 >  
-> Plug in your USB Blaster II, you should be prompted with `Choose where you would like to connect Altera USB Device.` by VMware Fusion. Select `Connect to Windows`  
-> Search for `Device Manager` in Windows  
-> You should have a device labeled `Unknown Device`, right-click it and select `Update Driver`  
-> Click `Browse my computer for drivers`, then `Browse...`, now select the folder that you downloaded and unzipped  
-> Click `Next`, then `Install this driver software anyways`  
-> You should now be able to find the device in `Hardware Setup` like normal  
+> Now move into the `USB-Blaster-ARM` folder  
+> Right click on the file `usbblstr` of type `Setup Information` and select install  
+> Click `Yes` to allow changes on the device  
+> Click `Install this driver software anyway`  
+> You should be able to now plug in your USB Blaster cable and synthesize! When you plug in the cable, make sure to select the option that allows Windows to have access to the USB Blaster  
+
 
 Credit:  
     VMware Install Instructions: lost_signal [here](https://www.reddit.com/r/vmware/comments/1cry8ej/comment/l426xtq/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button).  
-    USB Blaster II Modification: Ceniza [here](community.intel.com/t5/Programmable-Devices/Solution-USB-Blaster-Driver-for-Windows-11-ARM/m-p/1542318#M93417).  
+    USB Blaster Driver: mcmaster_ece [here](https://community.intel.com/t5/Programmable-Devices/Solution-USB-Blaster-Driver-for-Windows-11-ARM/m-p/1539561/highlight/true#M93299).  
     Miscellaneous Quartus Install Stuff: ZeddZoo [here](https://github.com/CMU-18240/240-How-to/wiki/Installing-Quartus-on-Windows)
