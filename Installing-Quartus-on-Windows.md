@@ -55,3 +55,13 @@ If everything worked (and your device is powered on and plugged in), you should 
 ![](https://i.imgur.com/Or96SfU.png)
 ![](https://i.imgur.com/zQ1gJRr.png)
 ![](https://i.imgur.com/16eIcE1.png)
+
+# Troubleshooting
+(From a Piazza Post)
+Q) I'm not able to select the correct device in Quartus when I run it locally since I cannot choose a family other than MAX 10. Is there any solution to this issue?
+
+A) You need to add Cyclone V device support.
+
+Here are the instructions to do so: https://www.intel.com/content/www/us/en/docs/programmable/683472/21-4/adding-device-support-and-other-fpga.html
+
+The Cyclone V package is on this page: https://www.intel.com/content/www/us/en/software-kit/825245/intel-quartus-prime-standard-edition-design-software-version-23-1-1-for-windows.html
