@@ -1,4 +1,4 @@
-## Your Spring 2024 TAs
+## Your Fall 2024 TAs
 | | | | |
 |-|-|-|-|
 Aaron  | <img src="https://github.com/CMU-18240/240-How-to/blob/master/F24_img/TA_AaronXu.jpeg" width="200"> | Siena | <img src="https://github.com/CMU-18240/240-How-to/blob/master/F24_img/TA_SienaLee.png" width="200">
