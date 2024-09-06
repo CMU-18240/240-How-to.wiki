@@ -1,3 +1,5 @@
+If you are interested in experimenting, feel free to try this, but we recommend you use the lab machines (hopefully they're working and another OS update didn't brick JTAG). TAs will likely not be able to help with installation (although you can always ask publicly on Piazza). 
+
 # On Mac (ARM Machines)
 On an ARM Mac (M1, M2, M3) you cannot run Quartus natively. You'll have to create a Windows 11 ARM virtual machine to install and run Quartus on.
 
