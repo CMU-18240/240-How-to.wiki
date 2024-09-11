@@ -18,7 +18,8 @@ rm -r ~/.vscode-server
 ```
 
 
-You also have around 20G in your private ECE space. If removing the large files/cached files did not solve the problem, you can move your files to your ece space using the mv command.
+You also have around 20G in your private ECE space. If removing the large files/cached files did not solve the problem, you can move your files to your ece space using the mv command. More info on this can be found [here](https://cmu-enterprise.atlassian.net/wiki/spaces/ITS/pages/2270429267/ECE+Clusters+Andrew+AFS+Andrew+Authentication)
 ```
 mv -r ~/<path to files> /afs/ece.cmu.edu/usr/<andrewID>/<new path in ece space>
 ```
+
