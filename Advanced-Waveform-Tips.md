@@ -29,8 +29,8 @@ of signals viewed on the waveform viewer to load later.
 
 ## Find when a signal goes to a specific value. 
 
-1. Find this option in the top menu bar. 
-<img width="226" alt="image" src="https://github.com/user-attachments/assets/4506252c-d204-47f7-8baf-3e706ecb6f0b">
+1. Find this option in the top menu bar. <img width="226" alt="image" src="https://github.com/user-attachments/assets/4506252c-d204-47f7-8baf-3e706ecb6f0b">
+
 2. Click on the drop down that says "Any Edge" and change it to "Value..."
 3. You should get a pop-up window that says value search. Enter the value you're looking for. You can use verilog syntax like 'h1234 to specify a hex number. Click OK. 
 4. Click on the signal you're searching in the left bar. 
