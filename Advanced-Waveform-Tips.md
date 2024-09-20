@@ -33,7 +33,7 @@ of signals viewed on the waveform viewer to load later.
 
 2. Click on the drop down that says "Any Edge" and change it to "Value..."
 3. You should get a pop-up window that says value search. Enter the value you're looking for. You can use verilog syntax like 'h1234 to specify a hex number. Click OK. 
-4. Click on the signal you're searching in the left bar. 
+4. Click on the signal you're searching in the left bar of the main view. 
 5. The 
 <img width="55" alt="image" src="https://github.com/user-attachments/assets/619f6a40-2b92-4c2b-aa86-b88e177f597c">
 buttons now find the next and previous instances of this value. Click around to see different times it appears. 
