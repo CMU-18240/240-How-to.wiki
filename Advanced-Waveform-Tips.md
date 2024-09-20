@@ -37,6 +37,8 @@ of signals viewed on the waveform viewer to load later.
 5. The 
 <img width="55" alt="image" src="https://github.com/user-attachments/assets/619f6a40-2b92-4c2b-aa86-b88e177f597c">
 buttons now find the next and previous instances of this value. Click around to see different times it appears. 
+<img width="1448" alt="image" src="https://github.com/user-attachments/assets/7c301c9a-c76f-4b94-8db2-17bfcde1f952">
+
 
 ## Trace Drivers
 1. Right click on a signal. 
