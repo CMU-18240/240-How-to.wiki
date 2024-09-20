@@ -66,7 +66,7 @@ viewer without having to open it with a new executable compiled externally.
 2. In the popup window titled "Simulation Setup," check the "Custom command" 
 option
 3. Enter your compilation command in the custom command box, which is likely of
-the form: `vcs -sverilog -debug <filename>.sv` or some variant of `make` for 18-341.
+the form: `vcs -sverilog -debug <filename>.sv`
 4. Either use the "Browse" button or type the directory you wish this command
 to be run in. Ensure that the filenames/paths in step 3 are relative to this
 directory.
@@ -88,7 +88,8 @@ of signals viewed on the waveform viewer to load later.
 ## Additional notes
 * To add more signals to the Wave View, highlight the desired signals and right
   click &rarr; Add to Waves &rarr; Add to Wave \#
-* Zoom in and out on the waveform by holding the CTRL key and using the +/- keys
+* To add all the signals in a module to the Wave View (for example, add all the signals in the DUT) you can right click on the module and add to waves (this is no different than selecting all the signals, but it's a bit faster.)
+* Zoom in and out on the waveform by holding the CTRL key and using the +/- keys or use the 2 and 1/2 scale buttons to zoom in and out by factors of 2. 
 * For multibit signals, you can change the display from hex to decimal by right
   clicking the signal &rarr; Set Radix &rarr; Decimal. Note that the "Decimal"
   radix is *signed*, so if you want unsigned you should set the radix to
