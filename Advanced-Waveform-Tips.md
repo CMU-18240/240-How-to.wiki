@@ -47,6 +47,6 @@ buttons now find the next and previous instances of this value. Click around to 
 
 ## Setting Breakpoints
 What is this, GDB? More like... better GDB...
-1. Click Simulator &rarr; Breakpoints.
-2. You have a ton of options here including stopping at certain points in the code, on value changes, etc. This can be especially useful for simulations that take a long time or loop infinitely. (You can always stop simulation prematurely with the red octagonal stop button too.)
+1. Click Simulator &rarr; Breakpoints. You can also do things like right click a line of code and set a breakpoint there. 
+2. You have a ton of options here including stopping at certain points in the code, on value changes, etc. You can even drag signals from the waveform viewer into the Breakpoints window. This can be especially useful for simulations that take a long time or loop infinitely. (You can always stop simulation prematurely with the red octagonal stop button too.)
 
