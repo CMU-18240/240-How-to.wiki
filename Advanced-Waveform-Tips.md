@@ -14,7 +14,7 @@ to be run in. Ensure that the filenames/paths in step 3 are relative to this
 directory. (Usually you don't need to modify this.) 
 5. Ensure the Action on OK option is set to "Rebuild and Start" and click "OK."
 6. You will receive compilation messages at the bottom of the primary DVE
-window. After compilation completes, you can execute the new simulation.
+window (under the "DVE Console" tab). After compilation completes, you can execute the new simulation. Remember that if you made syntax errors etc. compilation will fail, errors will be reported in that tab. If you don't fix them you will of course not see an updated simulation. 
 
 ## Saving signals across sessions
 You may find it irritating to have to close the waveform viewer, recompile your
