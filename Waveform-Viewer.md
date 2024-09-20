@@ -66,7 +66,7 @@ viewer without having to open it with a new executable compiled externally.
 2. In the popup window titled "Simulation Setup," check the "Custom command" 
 option
 3. Enter your compilation command in the custom command box, which is likely of
-the form: `vcs -sverilog -debug <filename>.sv`
+the form: `vcs -sverilog -debug <filename>.sv` or some variant of `make` for 18-341.
 4. Either use the "Browse" button or type the directory you wish this command
 to be run in. Ensure that the filenames/paths in step 3 are relative to this
 directory.
