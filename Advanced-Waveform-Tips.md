@@ -1,4 +1,4 @@
-See the 18-240 page [Waveform Viewer] for a refresher on the waveform viewer and some basic commands! 
+See the 18-240 page [[Waveform Viewer]] for a refresher on the waveform viewer and some basic commands! 
 The best way to get better with the waveform viewer is to use it. If you hover on a button, it should display text that tells you what it does. If you're still not sure, try it and find out!
 
 ## Recompiling within the waveform viewer
