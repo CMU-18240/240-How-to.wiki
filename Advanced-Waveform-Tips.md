@@ -41,6 +41,7 @@ buttons now find the next and previous instances of this value. Click around to 
 
 
 ## Trace Drivers
+"Trace Drivers" means "My signal is doing the wrong thing, what is the SV/other signals that are causing it to do the wrong thing". Sometimes it works better than other times. 
 1. Right click on a signal (in the left pane above, in the code, wherever). If you're interested in a specific time step set the time cursor first (pink line above). 
 2. Click on "trace drivers". It will show the code that is driving this signal. You can click on signals in the code too and trace them. 
 
