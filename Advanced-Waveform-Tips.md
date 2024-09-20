@@ -45,3 +45,8 @@ buttons now find the next and previous instances of this value. Click around to 
 1. Right click on a signal (in the left pane above, in the code, wherever). If you're interested in a specific time step set the time cursor first (pink line above). 
 2. Click on "trace drivers". It will show the code that is driving this signal. You can click on signals in the code too and trace them. 
 
+## Setting Breakpoints
+What is this, GDB? More like... better GDB...
+1. Click Simulator &rarr; Breakpoints.
+2. You have a ton of options here including stopping at certain points in the code, on value changes, etc. This can be especially useful for simulations that take a long time or loop infinitely. (You can always stop simulation prematurely with the red octagonal stop button too.)
+
