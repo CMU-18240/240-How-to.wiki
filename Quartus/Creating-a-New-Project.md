@@ -1,3 +1,5 @@
+**Page useful for semesters F24 and previous. For semesters after F24, see references to Vivado** 
+
 Note: **Make sure you have already set up your 240 paths.**
 
 ## Why use Quartus?
