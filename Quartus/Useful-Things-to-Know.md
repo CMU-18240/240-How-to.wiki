@@ -1,3 +1,5 @@
+**Page useful for semesters F24 and previous. For semesters after F24, see references to Vivado**
+
 ## How to compile your design
 (You can use any of the following methods):
 * Click Processing &rarr; Start Compilation
