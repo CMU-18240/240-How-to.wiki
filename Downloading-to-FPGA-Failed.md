@@ -1,3 +1,5 @@
+### The following is for Quartus and doesn't apply for the Xillinx Boards:
+
 Steps to take it failed to download to FPGA
 
     1. Check to see if the device name is right (EP4CE115F29C7)
