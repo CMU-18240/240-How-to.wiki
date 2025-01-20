@@ -1,21 +1,21 @@
 ## TA Office Hours
 
 ### Regular Office Hours
-Below is a table with the list of TA office hours for the semester (Fall '24).
+Below is a table with the list of TA office hours for the semester (Spring '25).
 
 | Day       | Time              | TA           |
 |-----------|-------------------|--------------|
-| Monday    | 11:00am-12:00pm   | Richard      |     
-|           | 12:00pm-1:00pm    | Sid, Jaehyun |
-|           | 2:00pm-3:00pm     | Victor, Nicholas|
-| Thursday  | 3:00pm-4:00pm     | Alice        |
-| Friday    | 2:00pm-3:00pm     | Nicholas     |
-|           | 4:30pm-6:30pm     | Rudy         |
-| Saturday  | 2:00pm-3:00pm     | Lilly        |
-|           | 3:00pm-4:00pm     | Rishabh      |
-|           | 4:00pm-5:00pm     | Aaron        |
-| Sunday    | 1:00pm-2:00pm     | Feya         |
-|           | 2:00pm-3:00pm     | Vishal, Gongwei|
+| Monday    | 10:00am-11:00am   | Sid          |     
+|           | 11:00am-12:00pm   | Carolyn, Nicholas |
+|           | 12:00pm-1:00pm    | Trey         |
+| Thursday  | 12:00pm-1:00pm    | David        |
+|           | 2:30pm-3:30pm     | Richard      |
+| Friday    | 2:00pm-3:00pm     | Lilly        |
+|           | 3:00pm-4:00pm     | Trey         |
+| Saturday  | 11:30am-12:30pm   | Rudy         |
+|           | 12:30pm-1:30pm    | Akul         |
+| Sunday    | 1:00pm-2:00pm     | Vishal       |
+|           | 2:00pm-3:00pm     | Vikram       |
 
 
 ### Location/Queue
@@ -29,12 +29,12 @@ checkoffs completed outside of their scheduled lab time. These will be held in H
 days with scheduled labs.
 | Day       | Time              | TA                |
 |-----------|-------------------|-------------------|
-| Tuesday   | 6:00pm - 7:00pm   | YJ, Akul          |
-| Wednesday | 6:00pm - 7:00pm   | Sid, Vishal       |
-| Thursday  | 6:00pm - 7:00pm   | Siena, Trey       |
+| Tuesday   | 6:00pm - 7:00pm   | Caroline, William |
+| Wednesday | 6:00pm - 7:00pm   | Jaehyun, Govind   |
+| Thursday  | 6:00pm - 7:00pm   | Alice, Aaron      |
 
-## Prof Nace's Office Hours
-Prof Nace's office hours are 2:00pm-4:00pm Tuesdays (HH A206).
+## Prof Bill Nace's Office Hours
+Prof Bill Nace's office hours are 1:00pm-3:00pm Wednesdays (HH A206).
 
-## Prof Zajdel's Office Hours
-Prof Zajdel's office hours are 2:00pm-4:00pm Thursdays (HH A210).
+## Prof Ziad Youssfi's Office Hours
+Prof Ziad Youssfi's office hours are 1:00pm-2:00pm Thursdays (HH A202).
