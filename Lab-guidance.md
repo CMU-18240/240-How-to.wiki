@@ -36,10 +36,12 @@ It should have the same name as whatever you defined your top level module to
 be. More often than not this would be your `ChipInterface` module.
 
 #### Did you select the right device in Quartus?
+For Vivado make sure the device for your project is **XC7S50CSGA324-1**.  
 Make sure the device for your Quartus project is the **Cyclone IV E** family,
 device number **EP4CE115F29C7**.
 
 #### Did you import pin assignments?
+For Vivado make sure you added **Boolean240.xdc** to your constraints.  
 Grab the `DE2_115.qsf` file from Canvas, then click Assignments &rarr; 
 Import Assignments and select this file.
 
