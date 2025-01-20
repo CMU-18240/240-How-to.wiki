@@ -1,4 +1,4 @@
-A syntax highlighter for VSCode so that it understands the RISC240 Assembly language
+A syntax highlighter for VSCode so that it understands the RISC240 Assembly language. You can find it [here](https://marketplace.visualstudio.com/items?itemName=bwgraham.risc240). 
 
 ```
 Name: risc240
