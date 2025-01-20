@@ -15,6 +15,7 @@ fi
 3. Edit your `~/.bashrc` and add the following:
 ```
 source /afs/ece.cmu.edu/class/ece240/bin/setup_240
+source /afs/ece/class/ece240/bin/setup_vivado
 ```
 
 Beware that this setup script may conflict with other classes! If you have issues, ensure that no other class setup scripts are in your `.bashrc`
@@ -23,6 +24,7 @@ Note: As of F20, to ensure you don't have any permission errors when logging int
 ```
 if [[ -r /afs/ece.cmu.edu/class/ece240 ]]; then
   source /afs/ece.cmu.edu/class/ece240/bin/setup_240
+  source /afs/ece/class/ece240/bin/setup_vivado
   # Feel free to add any other ECE-specific setup commands here
 fi
 ```
@@ -32,6 +34,7 @@ If everything worked, you should be able to run all of the following:
 ```
 which vcs
 which quartus
+which vivado
 which handin240
 ```
 and they should print out the path to these programs. If any of them print
