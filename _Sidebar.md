@@ -36,10 +36,6 @@
 * [[Waveform viewer]]
 * [[Advanced Waveform Tips]]
 * [[What is this error about BAD Quad]]
-### Quartus
-* [[Creating a new project]]
-* [[Useful things to know]]
-* [[Stormchaser Board]]
 ### handin240
 * [[FAQs]]
 * [[Overview of handin240]]
@@ -50,8 +46,13 @@
 
 ### 341 Material
 * [[Setting up handin341]]
+
+### Quartus Archive
+#### Quartus
+* [[Creating a new project]]
+* [[Useful things to know]]
+* [[Stormchaser Board]]
 #### Installing Quartus
-* See 240 Quartus Section for Basic Material
 * [[Installing Quartus on Windows]]
 * [[Installing the Quartus VM (for Intel‐based Macs, not those fancy new ones)]]
 * [[Installing the Quartus VM (for Apple Silicon Macs, those fancy new ones)]]
