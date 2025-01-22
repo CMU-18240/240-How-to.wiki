@@ -1,12 +1,12 @@
 Home stretch! Thankfully this is the easiest step by far.
 
-In order to properly use the tools in this class (namely VCS and Quartus), we
+In order to properly use the tools in this class (namely VCS and Vivado), we
 have to add these programs to your `PATH`.
 
 1. First, **SSH into an ECE machine**. If you did the previous step in setup,
    this should be easy-peasy.
 2. Edit your `~/.bash_profile` and add the following
-   to the *top* of the file:
+   to the *top* of the file. If the file doesn't exist, go ahead and create it:
 ```
 if [ -f $HOME/.bashrc ]; then
     source $HOME/.bashrc
@@ -28,7 +28,6 @@ Beware that this setup script may conflict with other classes! If you have issue
 If everything worked, you should be able to run all of the following:
 ```
 which vcs
-which quartus
 which vivado
 which handin240
 ```
