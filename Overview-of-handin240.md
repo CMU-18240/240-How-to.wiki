@@ -18,13 +18,17 @@ init_handin240
 and you'll have installed all the necessary dependencies for the handin script.
 
 ### Using the handin script
-To actually perform a handin, first make sure you are in a folder that has **all** of the files you need to hand in for the homework. Then run
+To actually perform a handin, first make sure you are in a folder that has **all** of the files you need to hand in. Then run
 ```bash
-handin240 hwNum
+handin240 (hwNum or labNum)
 ```
-Where `hwNum` is the number of the homework you are trying to submit. For example, to submit hw1 you would type into your terminal
+Where `hwNum` and labNum is the number of the homework or lab you are trying to submit. For example, to submit hw1 you would type into your terminal
 ```bash
 handin240 hw1
+```
+and to submit lab1 you would type into your terminal
+```bash
+handin240 lab1
 ```
 
 You may find it helpful to see what else the script can do:
