@@ -12,4 +12,4 @@ Sid | <img src="https://github.com/CMU-18240/240-How-to/blob/master/F25_img/TA_S
 Thomas | <img src="https://github.com/CMU-18240/240-How-to/blob/master/F25_img/TA_ThomasOBrien.jpg" width="200"> | Tiffany | <img src="https://github.com/CMU-18240/240-How-to/blob/master/F25_img/TA_TiffanyYang.png" width="200">
 Trey | <img src="https://github.com/CMU-18240/240-How-to/blob/master/F25_img/TA_TreyWagner.jpg" width="200"> | Tristan | <img src="https://github.com/CMU-18240/240-How-to/blob/master/F25_img/TA_TristanLiu.png" width="200">
 Vikram | <img src="https://github.com/CMU-18240/240-How-to/blob/master/F25_img/TA_VikramMani.png" width="200"> | |
-Prof. Bain | | Prof. Nace | <img src="https://github.com/CMU-18240/240-How-to/blob/master/F25_img/Nace.png" width="200">
+Prof. Bain | <img src="https://github.com/CMU-18240/240-How-to/blob/master/F25_img/Bain.png" width="200"> | Prof. Nace | <img src="https://github.com/CMU-18240/240-How-to/blob/master/F25_img/Nace.png" width="200">
