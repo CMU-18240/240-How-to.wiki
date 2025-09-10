@@ -9,15 +9,18 @@ Below is a table with the list of TA office hours for the semester (Fall '25).
 |           | 11:00am-12:00pm   | Trey |
 |           | 12:00pm-1:00pm    | Lilly Das, Feya |
 |           | 12:00pm-2:00pm    | Sid, Thomas, Vikram, Jason, Jonathan |
+|           | 2:00pm-3:00pm     | Clarence |
 | Tuesday   | 5:00pm-6:00pm     | Caleb |
 | Wednesday | 10:00am-12:00pm   | Ananya |
-|           | 12:00pm-2:00pm    | Siena |
-|           | 1:00pm-3:00pm     | Samantha |
+|           | 1:00pm-2:00pm     | Siena, Samantha |
+|           | 2:00pm-3:00pm     | Jerry, Samantha |
+|           | 5:00pm-6:00pm     | Rudy |
 | Thursday  | 3:30pm-5:30pm     | Tristan |
-|           | 5:00pm-6:00pm     | Clarence, Jerry |
-| Friday    | 2:00pm-3:00pm     | Jerry |
+| Friday    | 10:00am-11:00am   | Jonathan |
+|           | 12:50pm-1:50pm    | Jonathan |
+|           | 2:00pm-3:00pm     | Jerry, Clarence |
 |           | 3:00pm-4:00pm     | Lilly Das |
-|           | 4:00pm-6:00pm     | Rudy |
+|           | 5:00pm-6:00pm     | Rudy |
 | Saturday  | 12:00pm-2:00pm    | Lily Hu |
 | Sunday    | 10:00am-12:00pm   | David |
 |           | 11:00am-1:00pm    | Akul |
@@ -37,7 +40,7 @@ days with scheduled labs.
 |-----------|-------------------|-------------------|
 | Tuesday   | 6:00pm - 7:00pm   | Caleb, Govind |
 | Wednesday | 6:00pm - 7:00pm   | Tiffany, Trey |
-| Thursday  | 6:00pm - 7:00pm   | Clarence, Feya |
+| Thursday  | 6:00pm - 7:00pm   | Siena, Feya |
 
 ## Prof Bill Nace's Office Hours
 Prof Bill Nace's office hours are 2:00pm-4:00pm Tuesdays (HH A206).
