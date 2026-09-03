@@ -2,7 +2,7 @@
 
 ### Regular Office Hours
 
-Below is a table with the list of TA office hours for the semester (Fall '26).
+TA office hours for Fall '26:
 
 | Day       | Time              | TA |
 |-----------|-------------------|----|
@@ -38,8 +38,6 @@ TA office hours are held in the coves in the 1300 wing of HH.
 The queue can be found here: [https://ohq.eberly.cmu.edu/](https://ohq.eberly.cmu.edu/)
 
 ### Lab Office Hours
-
-Lab office hours are where students can ask lab-specific questions or get checkoffs completed outside of their scheduled lab time. They are held one hour prior to lab.
 
 | Day       | TA |
 |-----------|----|
